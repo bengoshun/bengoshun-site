@@ -320,12 +320,12 @@ function hsdScore(){
       <label><input type="radio" name="qsize" value="big"><span>301人以上</span></label>
       <label><input type="radio" name="qsize" value="small"><span>300人以下</span></label>
     </div>
-    <p style="font-size:.8rem; margin-top:8px; color:#4a514a;">※内部通報体制の整備は、301人以上の企業では法律上の義務、300人以下の企業では努力義務です。ただし、通報者への不利益取扱いの禁止・通報妨害の禁止などは企業規模を問わず適用されます。</p>
+    <p style="font-size:.8rem; margin-top:8px; color:#4a514a;">※公益通報への対応体制の整備は、301人以上の企業では法律上の義務、300人以下の企業では努力義務です。ただし、通報者への不利益取扱いの禁止・通報妨害の禁止などは企業規模を問わず適用されます。</p>
   </div>
 
   <div class="ktdcat">
     <h2>１　通報窓口・従事者・周知<small>法11条1項・2項</small></h2>
-    <div class="q"><div class="qt"><span class="num">Q1</span>内部通報の受付窓口を設け、受付・調査・是正までの対応体制を定めている。</div>
+    <div class="q"><div class="qt"><span class="num">Q1</span>公益通報の受付窓口を設け、受付・調査・是正までの対応体制を定めている。</div>
       <div class="opts" data-q="1"></div></div>
     <div class="q"><div class="qt"><span class="num">Q2</span>通報対応業務に従事する担当者（従事者）を書面で指定し、指定された本人にもその旨を伝えている。</div>
       <div class="opts" data-q="2"></div></div>
@@ -357,7 +357,7 @@ function hsdScore(){
       <div class="opts" data-q="9"></div></div>
     <div class="q"><div class="qt"><span class="num">Q10</span>解雇や懲戒を行う前に、対象者による通報の有無や、処分の決定者がそれを知っていたかを確認し、記録を残すプロセスがある（通報から1年以内の解雇・懲戒は、通報を理由とするものと推定されます）。</div>
       <div class="opts" data-q="10"></div></div>
-    <div class="q"><div class="qt"><span class="num">Q11</span>内部通報に関する社内規程を、法定指針の内容（従事者の定め、独立性の確保、範囲外共有の防止、不利益取扱いの防止など）に沿って整備している。</div>
+    <div class="q"><div class="qt"><span class="num">Q11</span>公益通報に関する社内規程を、法定指針の内容（従事者の定め、独立性の確保、範囲外共有の防止、不利益取扱いの防止など）に沿って整備している。</div>
       <div class="opts" data-q="11"></div></div>
     <div class="q"><div class="qt"><span class="num">Q12</span>通報対応の記録を適切に保管し、従業員への教育・研修や、運用実績の概要の開示を行っている。</div>
       <div class="opts" data-q="12"></div></div>
@@ -382,7 +382,7 @@ function hsdScore(){
 
     <!-- ▼お問い合わせ導線（設置時にリンク先・文言を編集してください）▼ -->
     <div class="ktdcta">
-      内部通報体制の整備（社内規程・退職合意書ひな形の見直し、従事者指定、研修等）に関するご相談は、<a href="#contact" style="color:var(--ktd-navy); font-weight:700;">下のお問い合わせ欄</a>のメールアドレスまでご連絡ください。
+      公益通報への対応体制の整備（社内規程・退職合意書ひな形の見直し、従事者指定、研修等）に関するご相談は、<a href="#contact" style="color:var(--ktd-navy); font-weight:700;">下のお問い合わせ欄</a>のメールアドレスまでご連絡ください。
     </div>
     <!-- ▲お問い合わせ導線▲ -->
   </div>
@@ -443,7 +443,7 @@ function ktdScore(){
   document.getElementById('ktdPct').textContent=pct+'%';
 
   var sizeNote = big
-    ? '貴社の規模（301人以上）では、内部通報体制の整備と従事者の指定は法律上の義務であり、改正法では、違反に対する行政措置（助言・指導、勧告、従事者を指定する義務については勧告に従わない場合の命令と、命令をした場合の公表）や、報告徴収・立入検査の権限、罰則が強化されています。'
+    ? '貴社の規模（301人以上）では、公益通報への対応体制の整備と従事者の指定は法律上の義務であり、改正法では、違反に対する行政措置（助言・指導、勧告、従事者を指定する義務については勧告に従わない場合の命令と、命令をした場合の公表）や、報告徴収・立入検査の権限、罰則が強化されています。'
     : '貴社の規模（300人以下）では体制整備は努力義務ですが、通報者への不利益取扱いの禁止、通報妨害の禁止と「通報しない」合意の無効、通報者探索の禁止、担当者個人への刑事罰は、企業規模を問わず適用されます。';
 
   if(pct>=90){
