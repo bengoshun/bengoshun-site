@@ -48641,10 +48641,51 @@ def build():
                + "\n".join(urls) + "\n</urlset>\n")
     with open(os.path.join(BASE, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write(sitemap)
+    # AI検索クローラーを明示的に許可（User-agent: * でも許可されるが、意図を明示する）
+    ai_bots = ("GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot",
+               "Claude-User", "anthropic-ai", "PerplexityBot", "Perplexity-User",
+               "Google-Extended", "CCBot", "Applebot-Extended", "meta-externalagent", "Bytespider")
+    robots = "".join(f"User-agent: {b}\nAllow: /\n\n" for b in ai_bots)
+    robots += f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n"
     with open(os.path.join(BASE, "robots.txt"), "w", encoding="utf-8") as f:
-        f.write(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
+        f.write(robots)
 
-    print(f"built: zh {len(arts)} / cn {len(arts)} / ja {n_ja} articles, 裁判例 {len(HANREI)} 件, {len(urls)} urls in sitemap.xml")
+    # ===== llms.txt（AI検索・LLM向けのサイト案内。https://llmstxt.org/ の形式） =====
+    by_cat = {}
+    for a in arts:
+        by_cat.setdefault(a["cat"], []).append(a)
+    L = [
+        "# 日本律師山崎駿／弁護士山﨑駿（bengoshun.com）",
+        "",
+        "> 日本の労働法・人事労務を会社経営者向けに解説する専門サイト。"
+        "繁體中文（既定・/）・简体中文（/cn/）・日本語（/ja/）の三言語。"
+        "執筆者は山﨑駿（弁護士・第一東京弁護士会・杜若経営法律事務所。使用者側＝会社側の労働法務が専門。"
+        "解雇・懲戒、残業代、ハラスメント、団体交渉、外国人雇用等を取り扱う）。",
+        "",
+        f"- 連絡先: {MAIL}",
+        f"- 全ページの一覧: {SITE_URL}/sitemap.xml",
+        "- 記事URLの規則: 繁體中文= /articles/<slug> ／ 简体中文= /cn/articles/<slug> ／ 日本語= /ja/articles/<slug>（拡張子なし）",
+        "- 各記事末尾に執筆者情報と作成日を記載。法令改正・裁判例は作成日時点の情報",
+        "",
+        "## 主要ページ",
+        f"- [プロフィール・著書・経歴（日本語）]({SITE_URL}/ja/about)",
+        f"- [關於律師（繁體中文）]({SITE_URL}/about)",
+        f"- [労働裁判例の解説一覧（日本語）]({SITE_URL}/ja/hanrei)",
+        f"- [解決事例]({SITE_URL}/ja/cases)",
+        f"- [お知らせ]({SITE_URL}/ja/news)",
+    ]
+    for cat, items in by_cat.items():
+        L += ["", f"## {CAT_JA[cat]}／{cat}"]
+        for a in sorted(items, key=lambda x: x["date"], reverse=True):
+            if a.get("ja"):
+                t, _ = ja_parts(a)
+                L.append(f"- [{t}]({SITE_URL}/ja/articles/{a['slug']})（繁體中文版: {SITE_URL}/articles/{a['slug']}）")
+            else:
+                L.append(f"- [{a['title']}]({SITE_URL}/articles/{a['slug']})")
+    with open(os.path.join(BASE, "llms.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(L) + "\n")
+
+    print(f"built: zh {len(arts)} / cn {len(arts)} / ja {n_ja} articles, 裁判例 {len(HANREI)} 件, {len(urls)} urls in sitemap.xml, llms.txt {len(L)} lines")
 
 JA_SUMMARY.update({
     "gyaku-pawahara": "パワハラは上司から部下への言動に限りません。厚労省指針は部下・同僚の言動（知識・経験の優位、集団による行為）も「優越的な関係」に該当すると明記。部下の中傷ビラによる料理長の自殺を労災と認めた裁判例（国・渋谷労基署長〔小田急レストランシステム〕事件）、管理職の相談を放置した会社に賠償を命じた裁判例（アンシス・ジャパン事件）を踏まえ、逆パワハラへの会社の対応を解説。",
