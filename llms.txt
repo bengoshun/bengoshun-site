@@ -28,6 +28,68 @@
 - [解決事例](https://bengoshun.com/ja/cases)
 - [お知らせ](https://bengoshun.com/ja/news)
 
+## 情報・個人情報・知財／資訊・個資・智財
+- [従業員から人事評価の資料を出せと言われたとき——開示請求を断れる範囲](https://bengoshun.com/ja/articles/kaiji-seikyu-jinji)（繁體中文版: https://bengoshun.com/articles/kaiji-seikyu-jinji）
+- [従業員が作ったものの著作権は会社のものか——著作権法15条の職務著作](https://bengoshun.com/ja/articles/shokumu-chosakuken)（繁體中文版: https://bengoshun.com/articles/shokumu-chosakuken）
+- [中国本社への従業員データ送信に「本人同意」は必要か——個情法28条の越境移転規制と実務対応](https://bengoshun.com/ja/articles/kojinjoho-kaigai-iten)（繁體中文版: https://bengoshun.com/articles/kojinjoho-kaigai-iten）
+- [令和8年個人情報保護法改正——2027年1月施行の刑事罰強化と両罰リスク](https://bengoshun.com/ja/articles/kojinjoho-r8-keibatsu)（繁體中文版: https://bengoshun.com/articles/kojinjoho-r8-keibatsu）
+- [従業員が顧客名簿を持ち出した——内部者による情報持ち出しへの対策](https://bengoshun.com/ja/articles/jugyoin-data-mochidashi)（繁體中文版: https://bengoshun.com/articles/jugyoin-data-mochidashi）
+- [従業員が開発した技術・書いたプログラムは誰のものか——職務発明と職務著作](https://bengoshun.com/ja/articles/shokumu-hatsumei)（繁體中文版: https://bengoshun.com/articles/shokumu-hatsumei）
+- [個人データ漏えいの損害賠償——判例と相場](https://bengoshun.com/ja/articles/kojinjoho-roei-baisho)（繁體中文版: https://bengoshun.com/articles/kojinjoho-roei-baisho）
+- [個人データ漏えい時の初動対応——報告・通知義務](https://bengoshun.com/ja/articles/kojinjoho-roei-shodo)（繁體中文版: https://bengoshun.com/articles/kojinjoho-roei-shodo）
+- [発信者情報開示請求——2022年10月からの新制度と時間との勝負](https://bengoshun.com/ja/articles/hasshinsha-joho-kaiji)（繁體中文版: https://bengoshun.com/articles/hasshinsha-joho-kaiji）
+- [NDA（秘密保持契約）の実務——「結んだのに使えない」を防ぐ](https://bengoshun.com/ja/articles/nda-jitsumu)（繁體中文版: https://bengoshun.com/articles/nda-jitsumu）
+- [顧客名簿を持って転職された——「営業秘密」として守れる条件](https://bengoshun.com/ja/articles/eigyo-himitsu)（繁體中文版: https://bengoshun.com/articles/eigyo-himitsu）
+- [個人情報保護法の中小企業実務——「うちは小さいから」は通用しない](https://bengoshun.com/ja/articles/kojinjoho-chusho-jitsumu)（繁體中文版: https://bengoshun.com/articles/kojinjoho-chusho-jitsumu）
+- [従業員のSNS炎上・情報漏えい対策——私的アカウントはどこまで規制できるか、規程の書き方](https://bengoshun.com/ja/articles/sns-joho-kitei)（繁體中文版: https://bengoshun.com/articles/sns-joho-kitei）
+- [生成AIの業務利用ルール——入力と出力の二つのリスク](https://bengoshun.com/ja/articles/seisei-ai-gyomu-riyo)（繁體中文版: https://bengoshun.com/articles/seisei-ai-gyomu-riyo）
+- [秘密保持誓約書の正しい取り方——入社時・在職中・退職時の三段構え](https://bengoshun.com/ja/articles/himitsu-hoji-seiyakusho)（繁體中文版: https://bengoshun.com/articles/himitsu-hoji-seiyakusho）
+- [職場の監視カメラはどこまで許されるか——更衣室・休憩室は絶対的な禁止領域](https://bengoshun.com/ja/articles/shokuba-kanshi-camera)（繁體中文版: https://bengoshun.com/articles/shokuba-kanshi-camera）
+- [企業SNSと著作権——画像・フォントの落とし穴](https://bengoshun.com/ja/articles/kaisha-sns-chosakuken)（繁體中文版: https://bengoshun.com/articles/kaisha-sns-chosakuken）
+- [社名・店名・ブランドの守り方——商号登記と商標登録は別物です](https://bengoshun.com/ja/articles/shogo-shohyo-hogo)（繁體中文版: https://bengoshun.com/articles/shogo-shohyo-hogo）
+- [Googleマップの悪質口コミ——削除請求の手順と禁じ手](https://bengoshun.com/ja/articles/google-kuchikomi-sakujo)（繁體中文版: https://bengoshun.com/articles/google-kuchikomi-sakujo）
+- [病歴・健康情報のプライバシー——無断HIV検査・内定取消しの裁判例](https://bengoshun.com/ja/articles/byoreki-privacy)（繁體中文版: https://bengoshun.com/articles/byoreki-privacy）
+- [従業員の会社メールを見てもいいのか——社内調査におけるモニタリングの限界](https://bengoshun.com/ja/articles/monitoring-chosa)（繁體中文版: https://bengoshun.com/articles/monitoring-chosa）
+
+## 不動産／不動產
+- [相続した使い道のない土地——国に引き取ってもらう制度と負担金](https://bengoshun.com/ja/articles/sozoku-tochi-kokko)（繁體中文版: https://bengoshun.com/articles/sozoku-tochi-kokko）
+- [エアコンが壊れたのに大家が直さない——修繕義務と賃料の当然減額](https://bengoshun.com/ja/articles/shuzen-gimu)（繁體中文版: https://bengoshun.com/articles/shuzen-gimu）
+- [家賃は上げられる——借地借家法32条の「賃料増減額請求権」](https://bengoshun.com/ja/articles/yachin-zogengaku)（繁體中文版: https://bengoshun.com/articles/yachin-zogengaku）
+- [隣の木の枝が越境してきた——2023年民法改正で自分で切れるようになった](https://bengoshun.com/ja/articles/rinchi-ekkyo)（繁體中文版: https://bengoshun.com/articles/rinchi-ekkyo）
+- [入居者が室内で亡くなったら——大家がしてはいけないこと・請求できるお金](https://bengoshun.com/ja/articles/nyukyosha-shibo)（繁體中文版: https://bengoshun.com/articles/nyukyosha-shibo）
+- [「上の階がうるさい」と入居者からクレーム——大家の義務はどこまでか](https://bengoshun.com/ja/articles/nyukyosha-soon)（繁體中文版: https://bengoshun.com/articles/nyukyosha-soon）
+- [入居者が室内で亡くなった——告知義務の範囲と「事故物件」の国交省ガイドライン](https://bengoshun.com/ja/articles/kodokushi-kokuchi)（繁體中文版: https://bengoshun.com/articles/kodokushi-kokuchi）
+- [自分のマンションで民泊をしたい——「年180日」ルール](https://bengoshun.com/ja/articles/minpaku-keiei)（繁體中文版: https://bengoshun.com/articles/minpaku-keiei）
+- [分譲マンションを買うと自動加入——管理組合・管理費・修繕積立金と総会の基本](https://bengoshun.com/ja/articles/kanri-kumiai)（繁體中文版: https://bengoshun.com/articles/kanri-kumiai）
+- [隣地との境界線が分からない——筆界特定制度と境界確定訴訟の使い分け](https://bengoshun.com/ja/articles/kyokai-kakutei)（繁體中文版: https://bengoshun.com/articles/kyokai-kakutei）
+- [賃貸管理を管理会社に任せる前に——賃貸住宅管理業法の基礎知識](https://bengoshun.com/ja/articles/kanri-itaku)（繁體中文版: https://bengoshun.com/articles/kanri-itaku）
+- [退去時の原状回復——壁紙の経年劣化を借主に請求してはいけない](https://bengoshun.com/ja/articles/shikikin-genjokaifuku)（繁體中文版: https://bengoshun.com/articles/shikikin-genjokaifuku）
+- [賃貸の「更新料」は合法か——最高裁判決と貸主・借主それぞれの実務](https://bengoshun.com/ja/articles/koshinryo-yuko)（繁體中文版: https://bengoshun.com/articles/koshinryo-yuko）
+- [保証会社の「追い出し条項」は最高裁で無効——家賃滞納でも許されない退去のさせ方](https://bengoshun.com/ja/articles/oidashi-joko)（繁體中文版: https://bengoshun.com/articles/oidashi-joko）
+- [「30年家賃保証」という甘い言葉——サブリース契約のリスクと新法規制](https://bengoshun.com/ja/articles/sublease-chui)（繁體中文版: https://bengoshun.com/articles/sublease-chui）
+- [重要事項説明とIT重説——台湾にいながら日本の不動産契約を完結させる](https://bengoshun.com/ja/articles/it-jusetsu)（繁體中文版: https://bengoshun.com/articles/it-jusetsu）
+- [手付金の放棄と倍返し——不動産売買を「やめる」ときの代価（民法557条）](https://bengoshun.com/ja/articles/tetsuke-hokai)（繁體中文版: https://bengoshun.com/articles/tetsuke-hokai）
+- [日本の不動産を相続して放置——相続登記はもう義務です](https://bengoshun.com/ja/articles/sozoku-toki)（繁體中文版: https://bengoshun.com/articles/sozoku-toki）
+- [仲介手数料「家賃1か月分」には実はルールがある——報酬告示の上限と取りすぎへの対応](https://bengoshun.com/ja/articles/chukai-tesuryo)（繁體中文版: https://bengoshun.com/articles/chukai-tesuryo）
+- [買った家が雨漏り・シロアリ・耐震不足——「契約不適合責任」の請求手段と期限](https://bengoshun.com/ja/articles/keiyaku-futekigo)（繁體中文版: https://bengoshun.com/articles/keiyaku-futekigo）
+- [放置した空き家の外壁が落ちて通行人にケガ——所有者の無過失責任](https://bengoshun.com/ja/articles/akiya-sekinin)（繁體中文版: https://bengoshun.com/articles/akiya-sekinin）
+- [外国人が日本で住宅ローンを組む——永住権が分水嶺。永住なしの現実的な選択肢](https://bengoshun.com/ja/articles/jutaku-loan)（繁體中文版: https://bengoshun.com/articles/jutaku-loan）
+- [老朽建物の建替えと立退き——立退料はいくら必要か](https://bengoshun.com/ja/articles/tachinoki-ryo)（繁體中文版: https://bengoshun.com/articles/tachinoki-ryo）
+- [家賃滞納の借主に、鍵交換・水道電気の停止はできるか——日本の「自力救済禁止」](https://bengoshun.com/ja/articles/jiriki-kyusai-kinshi)（繁體中文版: https://bengoshun.com/articles/jiriki-kyusai-kinshi）
+- [日本で不動産を買うとかかる税金——購入時・保有中・賃貸時の全体整理](https://bengoshun.com/ja/articles/fudosan-konyu-zei)（繁體中文版: https://bengoshun.com/articles/fudosan-konyu-zei）
+- [家を買ったら土地は借り物——「借地権」物件の基礎知識と売買の注意点](https://bengoshun.com/ja/articles/shakuchi-ken)（繁體中文版: https://bengoshun.com/articles/shakuchi-ken）
+- [台湾に住みながら固定資産税をどう払うか——非居住者オーナーの納税管理人制度](https://bengoshun.com/ja/articles/kotei-shisanzei-nozei)（繁體中文版: https://bengoshun.com/articles/kotei-shisanzei-nozei）
+- [退去時の原状回復——「通常損耗」を借主に負担させることはできない](https://bengoshun.com/ja/articles/genjokaifuku-tokuyaku)（繁體中文版: https://bengoshun.com/articles/genjokaifuku-tokuyaku）
+- [借主が法人だと家賃から20.42％引かれる——非居住者オーナーの源泉徴収](https://bengoshun.com/ja/articles/yachin-gensen)（繁體中文版: https://bengoshun.com/articles/yachin-gensen）
+- [家賃滞納、いつ解除できるか——「信頼関係破壊」の法理と正しい回収手順](https://bengoshun.com/ja/articles/yachin-tainou-kaijo)（繁體中文版: https://bengoshun.com/articles/yachin-tainou-kaijo）
+- [きょうだい共有の不動産、1人は売りたい1人は売りたくない——共有物分割の方法](https://bengoshun.com/ja/articles/kyoyu-bunkatsu)（繁體中文版: https://bengoshun.com/articles/kyoyu-bunkatsu）
+- [台湾在住でも日本の不動産には日本の相続税——国際相続の課税ルール](https://bengoshun.com/ja/articles/fudosan-sozoku-zei)（繁體中文版: https://bengoshun.com/articles/fudosan-sozoku-zei）
+- [非居住者が日本の不動産を売ると買主が10.21％源泉徴収——見落としがちなルール](https://bengoshun.com/ja/articles/hikyojusha-baikyaku)（繁體中文版: https://bengoshun.com/articles/hikyojusha-baikyaku）
+- [賃貸借の連帯保証人——「極度額」の記載がなければ保証は無効](https://bengoshun.com/ja/articles/hoshonin-kyodogaku)（繁體中文版: https://bengoshun.com/articles/hoshonin-kyodogaku）
+- [「契約は2年、2年経てば部屋は戻る」——間違いです。日本の賃貸借は自動では終わらない](https://bengoshun.com/ja/articles/teiki-shakuya)（繁體中文版: https://bengoshun.com/articles/teiki-shakuya）
+- [ペット禁止物件で無断飼育が発覚——すぐ解除できるか](https://bengoshun.com/ja/articles/mudan-pet)（繁體中文版: https://bengoshun.com/articles/mudan-pet）
+- [「30年家賃保証」の真実——サブリースと無断転貸・民泊の法律](https://bengoshun.com/ja/articles/mudan-tentai)（繁體中文版: https://bengoshun.com/articles/mudan-tentai）
+
 ## 解雇・退職／解僱・退職
 - [12月30日退職と12月31日退職——社会保険料が1か月分変わる](https://bengoshun.com/ja/articles/getsumatsu-taishoku)（繁體中文版: https://bengoshun.com/articles/getsumatsu-taishoku）
 - [新しい条件に同意しないなら解雇——日本における「変更解約告知」](https://bengoshun.com/ja/articles/henko-kaiyaku-kokuchi)（繁體中文版: https://bengoshun.com/articles/henko-kaiyaku-kokuchi）
@@ -335,28 +397,6 @@
 - [「この職務だけという約束で入社した」社員を異動させられるか——職種限定合意と配転命令:最高裁令和6年滋賀県社協事件](https://bengoshun.com/ja/articles/gentei-goi-haiten)（繁體中文版: https://bengoshun.com/articles/gentei-goi-haiten）
 - [65歳前の再雇用は拒否できるか——定年後継続雇用のレッドライン：津田電気計器事件と九州惣菜事件](https://bengoshun.com/ja/articles/saikoyo-kyohi)（繁體中文版: https://bengoshun.com/articles/saikoyo-kyohi）
 
-## 情報・個人情報・知財／資訊・個資・智財
-- [従業員が作ったものの著作権は会社のものか——著作権法15条の職務著作](https://bengoshun.com/ja/articles/shokumu-chosakuken)（繁體中文版: https://bengoshun.com/articles/shokumu-chosakuken）
-- [中国本社への従業員データ送信に「本人同意」は必要か——個情法28条の越境移転規制と実務対応](https://bengoshun.com/ja/articles/kojinjoho-kaigai-iten)（繁體中文版: https://bengoshun.com/articles/kojinjoho-kaigai-iten）
-- [令和8年個人情報保護法改正——2027年1月施行の刑事罰強化と両罰リスク](https://bengoshun.com/ja/articles/kojinjoho-r8-keibatsu)（繁體中文版: https://bengoshun.com/articles/kojinjoho-r8-keibatsu）
-- [従業員が顧客名簿を持ち出した——内部者による情報持ち出しへの対策](https://bengoshun.com/ja/articles/jugyoin-data-mochidashi)（繁體中文版: https://bengoshun.com/articles/jugyoin-data-mochidashi）
-- [従業員が開発した技術・書いたプログラムは誰のものか——職務発明と職務著作](https://bengoshun.com/ja/articles/shokumu-hatsumei)（繁體中文版: https://bengoshun.com/articles/shokumu-hatsumei）
-- [個人データ漏えいの損害賠償——判例と相場](https://bengoshun.com/ja/articles/kojinjoho-roei-baisho)（繁體中文版: https://bengoshun.com/articles/kojinjoho-roei-baisho）
-- [個人データ漏えい時の初動対応——報告・通知義務](https://bengoshun.com/ja/articles/kojinjoho-roei-shodo)（繁體中文版: https://bengoshun.com/articles/kojinjoho-roei-shodo）
-- [発信者情報開示請求——2022年10月からの新制度と時間との勝負](https://bengoshun.com/ja/articles/hasshinsha-joho-kaiji)（繁體中文版: https://bengoshun.com/articles/hasshinsha-joho-kaiji）
-- [NDA（秘密保持契約）の実務——「結んだのに使えない」を防ぐ](https://bengoshun.com/ja/articles/nda-jitsumu)（繁體中文版: https://bengoshun.com/articles/nda-jitsumu）
-- [顧客名簿を持って転職された——「営業秘密」として守れる条件](https://bengoshun.com/ja/articles/eigyo-himitsu)（繁體中文版: https://bengoshun.com/articles/eigyo-himitsu）
-- [個人情報保護法の中小企業実務——「うちは小さいから」は通用しない](https://bengoshun.com/ja/articles/kojinjoho-chusho-jitsumu)（繁體中文版: https://bengoshun.com/articles/kojinjoho-chusho-jitsumu）
-- [従業員のSNS炎上・情報漏えい対策——私的アカウントはどこまで規制できるか、規程の書き方](https://bengoshun.com/ja/articles/sns-joho-kitei)（繁體中文版: https://bengoshun.com/articles/sns-joho-kitei）
-- [生成AIの業務利用ルール——入力と出力の二つのリスク](https://bengoshun.com/ja/articles/seisei-ai-gyomu-riyo)（繁體中文版: https://bengoshun.com/articles/seisei-ai-gyomu-riyo）
-- [秘密保持誓約書の正しい取り方——入社時・在職中・退職時の三段構え](https://bengoshun.com/ja/articles/himitsu-hoji-seiyakusho)（繁體中文版: https://bengoshun.com/articles/himitsu-hoji-seiyakusho）
-- [職場の監視カメラはどこまで許されるか——更衣室・休憩室は絶対的な禁止領域](https://bengoshun.com/ja/articles/shokuba-kanshi-camera)（繁體中文版: https://bengoshun.com/articles/shokuba-kanshi-camera）
-- [企業SNSと著作権——画像・フォントの落とし穴](https://bengoshun.com/ja/articles/kaisha-sns-chosakuken)（繁體中文版: https://bengoshun.com/articles/kaisha-sns-chosakuken）
-- [社名・店名・ブランドの守り方——商号登記と商標登録は別物です](https://bengoshun.com/ja/articles/shogo-shohyo-hogo)（繁體中文版: https://bengoshun.com/articles/shogo-shohyo-hogo）
-- [Googleマップの悪質口コミ——削除請求の手順と禁じ手](https://bengoshun.com/ja/articles/google-kuchikomi-sakujo)（繁體中文版: https://bengoshun.com/articles/google-kuchikomi-sakujo）
-- [病歴・健康情報のプライバシー——無断HIV検査・内定取消しの裁判例](https://bengoshun.com/ja/articles/byoreki-privacy)（繁體中文版: https://bengoshun.com/articles/byoreki-privacy）
-- [従業員の会社メールを見てもいいのか——社内調査におけるモニタリングの限界](https://bengoshun.com/ja/articles/monitoring-chosa)（繁體中文版: https://bengoshun.com/articles/monitoring-chosa）
-
 ## 問題社員・懲戒／問題員工・懲戒
 - [懲戒としての減給の法定上限——労基法91条の2つの数字、計算方法と実務上の設計](https://bengoshun.com/ja/articles/genkyu-seigen-91)（繁體中文版: https://bengoshun.com/articles/genkyu-seigen-91）
 - [懲戒処分を取引先・メディアに公表してよいか——対外公表の法的な境界線](https://bengoshun.com/ja/articles/chokai-shagai-kohyo)（繁體中文版: https://bengoshun.com/articles/chokai-shagai-kohyo）
@@ -498,44 +538,6 @@
 - [「あなたがパワハラ加害者だ」と言われたら——申告された側の正しい動き方](https://bengoshun.com/ja/articles/kagaisha-taio)（繁體中文版: https://bengoshun.com/articles/kagaisha-taio）
 - [部下が上司を罵倒・集団無視・何かと「パワハラだ」——「逆パワハラ」への会社の対応](https://bengoshun.com/ja/articles/gyaku-pawahara)（繁體中文版: https://bengoshun.com/articles/gyaku-pawahara）
 - [セクハラ加害者の懲戒はどこまで重くできるか——最高裁L館事件が示した量定の基準](https://bengoshun.com/ja/articles/sekuhara-shobun-ryotei)（繁體中文版: https://bengoshun.com/articles/sekuhara-shobun-ryotei）
-
-## 不動産／不動產
-- [エアコンが壊れたのに大家が直さない——修繕義務と賃料の当然減額](https://bengoshun.com/ja/articles/shuzen-gimu)（繁體中文版: https://bengoshun.com/articles/shuzen-gimu）
-- [家賃は上げられる——借地借家法32条の「賃料増減額請求権」](https://bengoshun.com/ja/articles/yachin-zogengaku)（繁體中文版: https://bengoshun.com/articles/yachin-zogengaku）
-- [隣の木の枝が越境してきた——2023年民法改正で自分で切れるようになった](https://bengoshun.com/ja/articles/rinchi-ekkyo)（繁體中文版: https://bengoshun.com/articles/rinchi-ekkyo）
-- [入居者が室内で亡くなったら——大家がしてはいけないこと・請求できるお金](https://bengoshun.com/ja/articles/nyukyosha-shibo)（繁體中文版: https://bengoshun.com/articles/nyukyosha-shibo）
-- [「上の階がうるさい」と入居者からクレーム——大家の義務はどこまでか](https://bengoshun.com/ja/articles/nyukyosha-soon)（繁體中文版: https://bengoshun.com/articles/nyukyosha-soon）
-- [入居者が室内で亡くなった——告知義務の範囲と「事故物件」の国交省ガイドライン](https://bengoshun.com/ja/articles/kodokushi-kokuchi)（繁體中文版: https://bengoshun.com/articles/kodokushi-kokuchi）
-- [自分のマンションで民泊をしたい——「年180日」ルール](https://bengoshun.com/ja/articles/minpaku-keiei)（繁體中文版: https://bengoshun.com/articles/minpaku-keiei）
-- [分譲マンションを買うと自動加入——管理組合・管理費・修繕積立金と総会の基本](https://bengoshun.com/ja/articles/kanri-kumiai)（繁體中文版: https://bengoshun.com/articles/kanri-kumiai）
-- [隣地との境界線が分からない——筆界特定制度と境界確定訴訟の使い分け](https://bengoshun.com/ja/articles/kyokai-kakutei)（繁體中文版: https://bengoshun.com/articles/kyokai-kakutei）
-- [賃貸管理を管理会社に任せる前に——賃貸住宅管理業法の基礎知識](https://bengoshun.com/ja/articles/kanri-itaku)（繁體中文版: https://bengoshun.com/articles/kanri-itaku）
-- [退去時の原状回復——壁紙の経年劣化を借主に請求してはいけない](https://bengoshun.com/ja/articles/shikikin-genjokaifuku)（繁體中文版: https://bengoshun.com/articles/shikikin-genjokaifuku）
-- [賃貸の「更新料」は合法か——最高裁判決と貸主・借主それぞれの実務](https://bengoshun.com/ja/articles/koshinryo-yuko)（繁體中文版: https://bengoshun.com/articles/koshinryo-yuko）
-- [保証会社の「追い出し条項」は最高裁で無効——家賃滞納でも許されない退去のさせ方](https://bengoshun.com/ja/articles/oidashi-joko)（繁體中文版: https://bengoshun.com/articles/oidashi-joko）
-- [「30年家賃保証」という甘い言葉——サブリース契約のリスクと新法規制](https://bengoshun.com/ja/articles/sublease-chui)（繁體中文版: https://bengoshun.com/articles/sublease-chui）
-- [重要事項説明とIT重説——台湾にいながら日本の不動産契約を完結させる](https://bengoshun.com/ja/articles/it-jusetsu)（繁體中文版: https://bengoshun.com/articles/it-jusetsu）
-- [手付金の放棄と倍返し——不動産売買を「やめる」ときの代価（民法557条）](https://bengoshun.com/ja/articles/tetsuke-hokai)（繁體中文版: https://bengoshun.com/articles/tetsuke-hokai）
-- [日本の不動産を相続して放置——相続登記はもう義務です](https://bengoshun.com/ja/articles/sozoku-toki)（繁體中文版: https://bengoshun.com/articles/sozoku-toki）
-- [仲介手数料「家賃1か月分」には実はルールがある——報酬告示の上限と取りすぎへの対応](https://bengoshun.com/ja/articles/chukai-tesuryo)（繁體中文版: https://bengoshun.com/articles/chukai-tesuryo）
-- [買った家が雨漏り・シロアリ・耐震不足——「契約不適合責任」の請求手段と期限](https://bengoshun.com/ja/articles/keiyaku-futekigo)（繁體中文版: https://bengoshun.com/articles/keiyaku-futekigo）
-- [放置した空き家の外壁が落ちて通行人にケガ——所有者の無過失責任](https://bengoshun.com/ja/articles/akiya-sekinin)（繁體中文版: https://bengoshun.com/articles/akiya-sekinin）
-- [外国人が日本で住宅ローンを組む——永住権が分水嶺。永住なしの現実的な選択肢](https://bengoshun.com/ja/articles/jutaku-loan)（繁體中文版: https://bengoshun.com/articles/jutaku-loan）
-- [老朽建物の建替えと立退き——立退料はいくら必要か](https://bengoshun.com/ja/articles/tachinoki-ryo)（繁體中文版: https://bengoshun.com/articles/tachinoki-ryo）
-- [家賃滞納の借主に、鍵交換・水道電気の停止はできるか——日本の「自力救済禁止」](https://bengoshun.com/ja/articles/jiriki-kyusai-kinshi)（繁體中文版: https://bengoshun.com/articles/jiriki-kyusai-kinshi）
-- [日本で不動産を買うとかかる税金——購入時・保有中・賃貸時の全体整理](https://bengoshun.com/ja/articles/fudosan-konyu-zei)（繁體中文版: https://bengoshun.com/articles/fudosan-konyu-zei）
-- [家を買ったら土地は借り物——「借地権」物件の基礎知識と売買の注意点](https://bengoshun.com/ja/articles/shakuchi-ken)（繁體中文版: https://bengoshun.com/articles/shakuchi-ken）
-- [台湾に住みながら固定資産税をどう払うか——非居住者オーナーの納税管理人制度](https://bengoshun.com/ja/articles/kotei-shisanzei-nozei)（繁體中文版: https://bengoshun.com/articles/kotei-shisanzei-nozei）
-- [退去時の原状回復——「通常損耗」を借主に負担させることはできない](https://bengoshun.com/ja/articles/genjokaifuku-tokuyaku)（繁體中文版: https://bengoshun.com/articles/genjokaifuku-tokuyaku）
-- [借主が法人だと家賃から20.42％引かれる——非居住者オーナーの源泉徴収](https://bengoshun.com/ja/articles/yachin-gensen)（繁體中文版: https://bengoshun.com/articles/yachin-gensen）
-- [家賃滞納、いつ解除できるか——「信頼関係破壊」の法理と正しい回収手順](https://bengoshun.com/ja/articles/yachin-tainou-kaijo)（繁體中文版: https://bengoshun.com/articles/yachin-tainou-kaijo）
-- [きょうだい共有の不動産、1人は売りたい1人は売りたくない——共有物分割の方法](https://bengoshun.com/ja/articles/kyoyu-bunkatsu)（繁體中文版: https://bengoshun.com/articles/kyoyu-bunkatsu）
-- [台湾在住でも日本の不動産には日本の相続税——国際相続の課税ルール](https://bengoshun.com/ja/articles/fudosan-sozoku-zei)（繁體中文版: https://bengoshun.com/articles/fudosan-sozoku-zei）
-- [非居住者が日本の不動産を売ると買主が10.21％源泉徴収——見落としがちなルール](https://bengoshun.com/ja/articles/hikyojusha-baikyaku)（繁體中文版: https://bengoshun.com/articles/hikyojusha-baikyaku）
-- [賃貸借の連帯保証人——「極度額」の記載がなければ保証は無効](https://bengoshun.com/ja/articles/hoshonin-kyodogaku)（繁體中文版: https://bengoshun.com/articles/hoshonin-kyodogaku）
-- [「契約は2年、2年経てば部屋は戻る」——間違いです。日本の賃貸借は自動では終わらない](https://bengoshun.com/ja/articles/teiki-shakuya)（繁體中文版: https://bengoshun.com/articles/teiki-shakuya）
-- [ペット禁止物件で無断飼育が発覚——すぐ解除できるか](https://bengoshun.com/ja/articles/mudan-pet)（繁體中文版: https://bengoshun.com/articles/mudan-pet）
-- [「30年家賃保証」の真実——サブリースと無断転貸・民泊の法律](https://bengoshun.com/ja/articles/mudan-tentai)（繁體中文版: https://bengoshun.com/articles/mudan-tentai）
 
 ## 外国人の労務管理／外國人勞務
 - [「失踪が怖いから会社がパスポートを保管」——2025年東京高裁：違法](https://bengoshun.com/ja/articles/passport-hokan)（繁體中文版: https://bengoshun.com/articles/passport-hokan）
