@@ -28,6 +28,49 @@
 - [解決事例](https://bengoshun.com/ja/cases)
 - [お知らせ](https://bengoshun.com/ja/news)
 
+## 採用・雇用契約／招聘・僱用契約
+- [日本で人を雇うときの労働法チェックリスト](https://bengoshun.com/ja/articles/koyo-checklist)（繁體中文版: https://bengoshun.com/articles/koyo-checklist）
+- [日雇派遣の禁止と離職後1年——派遣法35条の4、35条の5と40条の9](https://bengoshun.com/ja/articles/haken-nikkei-kinshi)（繁體中文版: https://bengoshun.com/articles/haken-nikkei-kinshi）
+- [紹介料を賃金から取ることは刑事罰の対象——労基法6条の中間搾取の排除](https://bengoshun.com/ja/articles/chukan-sakushu)（繁體中文版: https://bengoshun.com/articles/chukan-sakushu）
+- [有期労働契約は最長何年まで結べるか——労基法14条の3年・5年の上限と、1年経過後の退職の自由](https://bengoshun.com/ja/articles/keiyaku-kikan-jogen)（繁體中文版: https://bengoshun.com/articles/keiyaku-kikan-jogen）
+- [試用期間満了時の本採用拒否も「解雇」——お試し期間だから自由に終われる、は誤り](https://bengoshun.com/ja/articles/shiyou-kikan)（繁體中文版: https://bengoshun.com/articles/shiyou-kikan）
+- [有期労働契約の無期転換——労契法18条の5年ルールと実務対応](https://bengoshun.com/ja/articles/mukitenkan)（繁體中文版: https://bengoshun.com/articles/mukitenkan）
+- [派遣社員の受入れは何年までか——事業所単位3年・個人単位3年の二重の期間制限と派遣先の意見聴取義務](https://bengoshun.com/ja/articles/haken-kikan-seigen)（繁體中文版: https://bengoshun.com/articles/haken-kikan-seigen）
+- [本採用拒否の正しい進め方——判断時期から通知書交付までの実務手順](https://bengoshun.com/ja/articles/honsaiyo-kyohi-tejun)（繁體中文版: https://bengoshun.com/articles/honsaiyo-kyohi-tejun）
+- [【裁判例特集】令和以降「本採用拒否が有効」とされた裁判例5選——試用期間の解雇が通る共通点](https://bengoshun.com/ja/articles/hanrei-honsaiyo-yuko)（繁體中文版: https://bengoshun.com/articles/hanrei-honsaiyo-yuko）
+- [試用期間の評価と記録の付け方——本採用可否を決める3か月の取扱説明書](https://bengoshun.com/ja/articles/shiyo-kikan-hyoka-kiroku)（繁體中文版: https://bengoshun.com/articles/shiyo-kikan-hyoka-kiroku）
+- [【最新判例】出資者が手を引き診療所開設が白紙——医師の内定取消で契約期間全額572万円の支払命令（医療法人社団紫穏会事件）](https://bengoshun.com/ja/articles/hanrei-shionkai-naitei)（繁體中文版: https://bengoshun.com/articles/hanrei-shionkai-naitei）
+- [採用面接で「聞いてはいけない質問」——本籍・家族・宗教・結婚出産の予定は、聞いた時点でリスク](https://bengoshun.com/ja/articles/saiyo-mensetsu-shitsumon)（繁體中文版: https://bengoshun.com/articles/saiyo-mensetsu-shitsumon）
+- [「業務委託」は本当に委託か——労働者性の判断基準](https://bengoshun.com/ja/articles/rodosha-sei)（繁體中文版: https://bengoshun.com/articles/rodosha-sei）
+- [従業員37.5人以上で障害者雇用義務——2026年7月から法定雇用率2.7％](https://bengoshun.com/ja/articles/shogaisha-koyo)（繁體中文版: https://bengoshun.com/articles/shogaisha-koyo）
+- [契約社員も5年で「無期雇用」になれる——無期転換ルール（労契法18条）](https://bengoshun.com/ja/articles/muki-tenkan)（繁體中文版: https://bengoshun.com/articles/muki-tenkan）
+- [スポットワーク（スキマバイト）と労働法——アプリ1タップで労働契約が成立する](https://bengoshun.com/ja/articles/spot-work)（繁體中文版: https://bengoshun.com/articles/spot-work）
+- [内定を出した後に取り消せるか——内定取消しの法律リスク](https://bengoshun.com/ja/articles/naitei-torikeshi)（繁體中文版: https://bengoshun.com/articles/naitei-torikeshi）
+- [【裁判例紹介】試用期間中の解雇が有効とされた例——日本基礎技術事件（大阪高判平成24年2月10日労判1045号5頁）](https://bengoshun.com/ja/articles/hanrei-nihon-kiso)（繁體中文版: https://bengoshun.com/articles/hanrei-nihon-kiso）
+- [【裁判例紹介】試用期間「途中」の解雇は満了時より難しい——ニュース証券事件（東京高判平成21年9月15日労判991号153頁）](https://bengoshun.com/ja/articles/hanrei-news-shoken)（繁體中文版: https://bengoshun.com/articles/hanrei-news-shoken）
+- [【裁判例紹介】内々定の取消し——労働契約は不成立でも損害賠償——コーセーアールイー事件（福岡高判平成23年3月10日労判1020号82頁）](https://bengoshun.com/ja/articles/hanrei-kose-nainaitei)（繁體中文版: https://bengoshun.com/articles/hanrei-kose-nainaitei）
+- [内定辞退と内定者フォロー——学生は辞退できるのに、会社は取り消せない非対称](https://bengoshun.com/ja/articles/naitei-jitai)（繁體中文版: https://bengoshun.com/articles/naitei-jitai）
+- [【古典判例】「グルーミーな印象」では内定取消しはできない——大日本印刷事件（最二小判昭和54年7月20日民集33巻5号582頁）](https://bengoshun.com/ja/articles/hanrei-dainippon-naitei)（繁體中文版: https://bengoshun.com/articles/hanrei-dainippon-naitei）
+- [無期転換のクーリング期間——「6か月空けて再雇用すればリセット」の誤解とリスク](https://bengoshun.com/ja/articles/muki-tenkan-cooling)（繁體中文版: https://bengoshun.com/articles/muki-tenkan-cooling）
+- [タトゥーと日本の職場——採用拒否・服務規律・解雇の限界](https://bengoshun.com/ja/articles/tattoo-saiyo)（繁體中文版: https://bengoshun.com/articles/tattoo-saiyo）
+- [「試用期間をもう3か月延長」はできるか——試用期間の延長と本採用拒否](https://bengoshun.com/ja/articles/shiyo-kikan-encho)（繁體中文版: https://bengoshun.com/articles/shiyo-kikan-encho）
+- [研修を終えてすぐ退職——研修費用は取り戻せるか。日本の裁判所は二分する](https://bengoshun.com/ja/articles/kenshuhiyo-henkan)（繁體中文版: https://bengoshun.com/articles/kenshuhiyo-henkan）
+- [求人票の条件と実際が違う——「入社時に話せばいい」は訴訟と行政指導の入口](https://bengoshun.com/ja/articles/kyujinhyo-soi)（繁體中文版: https://bengoshun.com/articles/kyujinhyo-soi）
+- [雇用契約書の必須条項——2024年4月から追加された明示事項、ひな形は更新済みですか](https://bengoshun.com/ja/articles/koyokeiyakusho-joko)（繁體中文版: https://bengoshun.com/articles/koyokeiyakusho-joko）
+- [有期契約の更新手続適正化——「自動更新」は雇止め敗訴への最短ルート](https://bengoshun.com/ja/articles/yuki-koshin-tetsuzuki)（繁體中文版: https://bengoshun.com/articles/yuki-koshin-tetsuzuki）
+- [入社誓約書に書くべきこと——有効な条項・無効な条項・身元保証書の極度額](https://bengoshun.com/ja/articles/nyusha-seiyakusho)（繁體中文版: https://bengoshun.com/articles/nyusha-seiyakusho）
+- [内定者研修・入社前課題は義務か——内定の法的性質と拒否の帰結](https://bengoshun.com/ja/articles/naiteisha-kenshu)（繁體中文版: https://bengoshun.com/articles/naiteisha-kenshu）
+- [労働契約は口頭でも成立する——合意原則（労契法6条）と証明の方法](https://bengoshun.com/ja/articles/koto-rodokeiyaku)（繁體中文版: https://bengoshun.com/articles/koto-rodokeiyaku）
+- [【古典判例】試用期間満了の本採用拒否＝解雇——三菱樹脂事件（最大判昭和48年12月12日民集27巻11号1536頁）](https://bengoshun.com/ja/articles/hanrei-mitsubishi-jushi)（繁體中文版: https://bengoshun.com/articles/hanrei-mitsubishi-jushi）
+- [採用前の身元調査・前職照会はどこまでできるか——経歴詐称への防衛線の築き方](https://bengoshun.com/ja/articles/mimoto-chosa)（繁體中文版: https://bengoshun.com/articles/mimoto-chosa）
+- [友人を紹介したら報奨金——リファラル採用の適法な設計](https://bengoshun.com/ja/articles/referral-saiyo)（繁體中文版: https://bengoshun.com/articles/referral-saiyo）
+- [「試用期間満了で本採用拒否すればよい」は日本では通用しない——試用期間の日台差](https://bengoshun.com/ja/articles/shiyo-kikan-nittai)（繁體中文版: https://bengoshun.com/articles/shiyo-kikan-nittai）
+- [雇用契約書を作らずに働かせている——口約束採用の危険](https://bengoshun.com/ja/articles/koyokeiyakusho-nai)（繁體中文版: https://bengoshun.com/articles/koyokeiyakusho-nai）
+- [身元保証書はまだ使えるか——2020年民法改正後は極度額がないと無効](https://bengoshun.com/ja/articles/mimoto-hosho)（繁體中文版: https://bengoshun.com/articles/mimoto-hosho）
+- [高校生アルバイトを雇いたい——18歳未満の雇用ルールと禁止事項](https://bengoshun.com/ja/articles/nenshosha-koyo)（繁體中文版: https://bengoshun.com/articles/nenshosha-koyo）
+- [定年後再雇用の嘱託にも「無期転換」は起きるか——有期特措法の第二種計画認定:申請していない会社の盲点](https://bengoshun.com/ja/articles/muki-tenkan-tokurei)（繁體中文版: https://bengoshun.com/articles/muki-tenkan-tokurei）
+- [「偽装請負」のレッドラインはどこか——業務委託先への現場指揮命令のリスクと労働契約申込みみなし制度](https://bengoshun.com/ja/articles/giso-ukeoi)（繁體中文版: https://bengoshun.com/articles/giso-ukeoi）
+
 ## 情報・個人情報・知財／資訊・個資・智財
 - [従業員から人事評価の資料を出せと言われたとき——開示請求を断れる範囲](https://bengoshun.com/ja/articles/kaiji-seikyu-jinji)（繁體中文版: https://bengoshun.com/articles/kaiji-seikyu-jinji）
 - [従業員が作ったものの著作権は会社のものか——著作権法15条の職務著作](https://bengoshun.com/ja/articles/shokumu-chosakuken)（繁體中文版: https://bengoshun.com/articles/shokumu-chosakuken）
@@ -191,48 +234,6 @@
 - [「雇用保険に入れていなかった」が発覚したら——会社のリスクと遡及加入の実務](https://bengoshun.com/ja/articles/koyohoken-mikanyu)（繁體中文版: https://bengoshun.com/articles/koyohoken-mikanyu）
 - [休職中は無給なのに社会保険料は取られる——誰が・どう払う・払えないとき](https://bengoshun.com/ja/articles/kyushoku-shaho-hoken)（繁體中文版: https://bengoshun.com/articles/kyushoku-shaho-hoken）
 - [退職勧奨の面談で使える——「再就職手当」早期転職ほど得になる仕組み](https://bengoshun.com/ja/articles/saishushoku-teate)（繁體中文版: https://bengoshun.com/articles/saishushoku-teate）
-
-## 採用・雇用契約／招聘・僱用契約
-- [日雇派遣の禁止と離職後1年——派遣法35条の4、35条の5と40条の9](https://bengoshun.com/ja/articles/haken-nikkei-kinshi)（繁體中文版: https://bengoshun.com/articles/haken-nikkei-kinshi）
-- [紹介料を賃金から取ることは刑事罰の対象——労基法6条の中間搾取の排除](https://bengoshun.com/ja/articles/chukan-sakushu)（繁體中文版: https://bengoshun.com/articles/chukan-sakushu）
-- [有期労働契約は最長何年まで結べるか——労基法14条の3年・5年の上限と、1年経過後の退職の自由](https://bengoshun.com/ja/articles/keiyaku-kikan-jogen)（繁體中文版: https://bengoshun.com/articles/keiyaku-kikan-jogen）
-- [試用期間満了時の本採用拒否も「解雇」——お試し期間だから自由に終われる、は誤り](https://bengoshun.com/ja/articles/shiyou-kikan)（繁體中文版: https://bengoshun.com/articles/shiyou-kikan）
-- [有期労働契約の無期転換——労契法18条の5年ルールと実務対応](https://bengoshun.com/ja/articles/mukitenkan)（繁體中文版: https://bengoshun.com/articles/mukitenkan）
-- [派遣社員の受入れは何年までか——事業所単位3年・個人単位3年の二重の期間制限と派遣先の意見聴取義務](https://bengoshun.com/ja/articles/haken-kikan-seigen)（繁體中文版: https://bengoshun.com/articles/haken-kikan-seigen）
-- [本採用拒否の正しい進め方——判断時期から通知書交付までの実務手順](https://bengoshun.com/ja/articles/honsaiyo-kyohi-tejun)（繁體中文版: https://bengoshun.com/articles/honsaiyo-kyohi-tejun）
-- [【裁判例特集】令和以降「本採用拒否が有効」とされた裁判例5選——試用期間の解雇が通る共通点](https://bengoshun.com/ja/articles/hanrei-honsaiyo-yuko)（繁體中文版: https://bengoshun.com/articles/hanrei-honsaiyo-yuko）
-- [試用期間の評価と記録の付け方——本採用可否を決める3か月の取扱説明書](https://bengoshun.com/ja/articles/shiyo-kikan-hyoka-kiroku)（繁體中文版: https://bengoshun.com/articles/shiyo-kikan-hyoka-kiroku）
-- [【最新判例】出資者が手を引き診療所開設が白紙——医師の内定取消で契約期間全額572万円の支払命令（医療法人社団紫穏会事件）](https://bengoshun.com/ja/articles/hanrei-shionkai-naitei)（繁體中文版: https://bengoshun.com/articles/hanrei-shionkai-naitei）
-- [採用面接で「聞いてはいけない質問」——本籍・家族・宗教・結婚出産の予定は、聞いた時点でリスク](https://bengoshun.com/ja/articles/saiyo-mensetsu-shitsumon)（繁體中文版: https://bengoshun.com/articles/saiyo-mensetsu-shitsumon）
-- [「業務委託」は本当に委託か——労働者性の判断基準](https://bengoshun.com/ja/articles/rodosha-sei)（繁體中文版: https://bengoshun.com/articles/rodosha-sei）
-- [従業員37.5人以上で障害者雇用義務——2026年7月から法定雇用率2.7％](https://bengoshun.com/ja/articles/shogaisha-koyo)（繁體中文版: https://bengoshun.com/articles/shogaisha-koyo）
-- [契約社員も5年で「無期雇用」になれる——無期転換ルール（労契法18条）](https://bengoshun.com/ja/articles/muki-tenkan)（繁體中文版: https://bengoshun.com/articles/muki-tenkan）
-- [スポットワーク（スキマバイト）と労働法——アプリ1タップで労働契約が成立する](https://bengoshun.com/ja/articles/spot-work)（繁體中文版: https://bengoshun.com/articles/spot-work）
-- [内定を出した後に取り消せるか——内定取消しの法律リスク](https://bengoshun.com/ja/articles/naitei-torikeshi)（繁體中文版: https://bengoshun.com/articles/naitei-torikeshi）
-- [【裁判例紹介】試用期間中の解雇が有効とされた例——日本基礎技術事件（大阪高判平成24年2月10日労判1045号5頁）](https://bengoshun.com/ja/articles/hanrei-nihon-kiso)（繁體中文版: https://bengoshun.com/articles/hanrei-nihon-kiso）
-- [【裁判例紹介】試用期間「途中」の解雇は満了時より難しい——ニュース証券事件（東京高判平成21年9月15日労判991号153頁）](https://bengoshun.com/ja/articles/hanrei-news-shoken)（繁體中文版: https://bengoshun.com/articles/hanrei-news-shoken）
-- [【裁判例紹介】内々定の取消し——労働契約は不成立でも損害賠償——コーセーアールイー事件（福岡高判平成23年3月10日労判1020号82頁）](https://bengoshun.com/ja/articles/hanrei-kose-nainaitei)（繁體中文版: https://bengoshun.com/articles/hanrei-kose-nainaitei）
-- [内定辞退と内定者フォロー——学生は辞退できるのに、会社は取り消せない非対称](https://bengoshun.com/ja/articles/naitei-jitai)（繁體中文版: https://bengoshun.com/articles/naitei-jitai）
-- [【古典判例】「グルーミーな印象」では内定取消しはできない——大日本印刷事件（最二小判昭和54年7月20日民集33巻5号582頁）](https://bengoshun.com/ja/articles/hanrei-dainippon-naitei)（繁體中文版: https://bengoshun.com/articles/hanrei-dainippon-naitei）
-- [無期転換のクーリング期間——「6か月空けて再雇用すればリセット」の誤解とリスク](https://bengoshun.com/ja/articles/muki-tenkan-cooling)（繁體中文版: https://bengoshun.com/articles/muki-tenkan-cooling）
-- [タトゥーと日本の職場——採用拒否・服務規律・解雇の限界](https://bengoshun.com/ja/articles/tattoo-saiyo)（繁體中文版: https://bengoshun.com/articles/tattoo-saiyo）
-- [「試用期間をもう3か月延長」はできるか——試用期間の延長と本採用拒否](https://bengoshun.com/ja/articles/shiyo-kikan-encho)（繁體中文版: https://bengoshun.com/articles/shiyo-kikan-encho）
-- [研修を終えてすぐ退職——研修費用は取り戻せるか。日本の裁判所は二分する](https://bengoshun.com/ja/articles/kenshuhiyo-henkan)（繁體中文版: https://bengoshun.com/articles/kenshuhiyo-henkan）
-- [求人票の条件と実際が違う——「入社時に話せばいい」は訴訟と行政指導の入口](https://bengoshun.com/ja/articles/kyujinhyo-soi)（繁體中文版: https://bengoshun.com/articles/kyujinhyo-soi）
-- [雇用契約書の必須条項——2024年4月から追加された明示事項、ひな形は更新済みですか](https://bengoshun.com/ja/articles/koyokeiyakusho-joko)（繁體中文版: https://bengoshun.com/articles/koyokeiyakusho-joko）
-- [有期契約の更新手続適正化——「自動更新」は雇止め敗訴への最短ルート](https://bengoshun.com/ja/articles/yuki-koshin-tetsuzuki)（繁體中文版: https://bengoshun.com/articles/yuki-koshin-tetsuzuki）
-- [入社誓約書に書くべきこと——有効な条項・無効な条項・身元保証書の極度額](https://bengoshun.com/ja/articles/nyusha-seiyakusho)（繁體中文版: https://bengoshun.com/articles/nyusha-seiyakusho）
-- [内定者研修・入社前課題は義務か——内定の法的性質と拒否の帰結](https://bengoshun.com/ja/articles/naiteisha-kenshu)（繁體中文版: https://bengoshun.com/articles/naiteisha-kenshu）
-- [労働契約は口頭でも成立する——合意原則（労契法6条）と証明の方法](https://bengoshun.com/ja/articles/koto-rodokeiyaku)（繁體中文版: https://bengoshun.com/articles/koto-rodokeiyaku）
-- [【古典判例】試用期間満了の本採用拒否＝解雇——三菱樹脂事件（最大判昭和48年12月12日民集27巻11号1536頁）](https://bengoshun.com/ja/articles/hanrei-mitsubishi-jushi)（繁體中文版: https://bengoshun.com/articles/hanrei-mitsubishi-jushi）
-- [採用前の身元調査・前職照会はどこまでできるか——経歴詐称への防衛線の築き方](https://bengoshun.com/ja/articles/mimoto-chosa)（繁體中文版: https://bengoshun.com/articles/mimoto-chosa）
-- [友人を紹介したら報奨金——リファラル採用の適法な設計](https://bengoshun.com/ja/articles/referral-saiyo)（繁體中文版: https://bengoshun.com/articles/referral-saiyo）
-- [「試用期間満了で本採用拒否すればよい」は日本では通用しない——試用期間の日台差](https://bengoshun.com/ja/articles/shiyo-kikan-nittai)（繁體中文版: https://bengoshun.com/articles/shiyo-kikan-nittai）
-- [雇用契約書を作らずに働かせている——口約束採用の危険](https://bengoshun.com/ja/articles/koyokeiyakusho-nai)（繁體中文版: https://bengoshun.com/articles/koyokeiyakusho-nai）
-- [身元保証書はまだ使えるか——2020年民法改正後は極度額がないと無効](https://bengoshun.com/ja/articles/mimoto-hosho)（繁體中文版: https://bengoshun.com/articles/mimoto-hosho）
-- [高校生アルバイトを雇いたい——18歳未満の雇用ルールと禁止事項](https://bengoshun.com/ja/articles/nenshosha-koyo)（繁體中文版: https://bengoshun.com/articles/nenshosha-koyo）
-- [定年後再雇用の嘱託にも「無期転換」は起きるか——有期特措法の第二種計画認定:申請していない会社の盲点](https://bengoshun.com/ja/articles/muki-tenkan-tokurei)（繁體中文版: https://bengoshun.com/articles/muki-tenkan-tokurei）
-- [「偽装請負」のレッドラインはどこか——業務委託先への現場指揮命令のリスクと労働契約申込みみなし制度](https://bengoshun.com/ja/articles/giso-ukeoi)（繁體中文版: https://bengoshun.com/articles/giso-ukeoi）
 
 ## 労災・安全衛生／工傷・安全健康
 - [高年齢者の労災対策が令和8年4月から努力義務に——安衛法62条の2と新指針](https://bengoshun.com/ja/articles/koreisha-anzen)（繁體中文版: https://bengoshun.com/articles/koreisha-anzen）
