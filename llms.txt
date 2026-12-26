@@ -28,6 +28,98 @@
 - [解決事例](https://bengoshun.com/ja/cases)
 - [お知らせ](https://bengoshun.com/ja/news)
 
+## 労災・安全衛生／工傷・安全健康
+- [従業員が負傷して休業したときの報告義務――令和7年1月から電子申請が原則](https://bengoshun.com/ja/articles/shishobyo-hokoku)（繁體中文版: https://bengoshun.com/articles/shishobyo-hokoku）
+- [労働災害で最も多い型は「転倒」――37,195人と床面・通路・照明の管理](https://bengoshun.com/ja/articles/tento-saigai)（繁體中文版: https://bengoshun.com/articles/tento-saigai）
+- [年度内の健康診断がまだ終わっていない——定期健診の11項目と50人以上の報告義務](https://bengoshun.com/ja/articles/teiki-kenshin-jitsumu)（繁體中文版: https://bengoshun.com/articles/teiki-kenshin-jitsumu）
+- [高年齢者の労災対策が令和8年4月から努力義務に——安衛法62条の2と新指針](https://bengoshun.com/ja/articles/koreisha-anzen)（繁體中文版: https://bengoshun.com/articles/koreisha-anzen）
+- [事業主本人やフリーランスも労災保険に入れる——33条の特別加入の七類型](https://bengoshun.com/ja/articles/rosai-tokubetsu-kanyu)（繁體中文版: https://bengoshun.com/articles/rosai-tokubetsu-kanyu）
+- [雇入れ時の安全衛生教育——2024年４月から全業種で８項目すべてが必要に（安衛則35条）](https://bengoshun.com/ja/articles/yatoire-anzen-kyoiku)（繁體中文版: https://bengoshun.com/articles/yatoire-anzen-kyoiku）
+- [洗浄剤・溶剤を使う会社も「化学物質管理者」の選任が必要——約2,900物質の自律的管理と14日以内の選任義務（安衛則12条の5）](https://bengoshun.com/ja/articles/kagaku-busshitsu-kanrisha)（繁體中文版: https://bengoshun.com/articles/kagaku-busshitsu-kanrisha）
+- [定期健診4項目すべて異常——労災保険の無料精密検査「二次健康診断等給付」と会社の証明義務](https://bengoshun.com/ja/articles/niji-kenshin-kyufu)（繁體中文版: https://bengoshun.com/articles/niji-kenshin-kyufu）
+- [従業員がカスハラでメンタル不調に——労災認定基準と会社の責任](https://bengoshun.com/ja/articles/kasuhara-rosai-nintei)（繁體中文版: https://bengoshun.com/articles/kasuhara-rosai-nintei）
+- [様子がおかしい従業員がいる——メンタル不調への会社の正しい対応順序（受診勧奨・休職・労災・記録）](https://bengoshun.com/ja/articles/mental-fuchosha-taio)（繁體中文版: https://bengoshun.com/articles/mental-fuchosha-taio）
+- [「このけがは健康保険で」は違法の入口——「労災かくし」の構造と対抗法](https://bengoshun.com/ja/articles/rosai-kakushi)（繁體中文版: https://bengoshun.com/articles/rosai-kakushi）
+- [「産業医」は誰の医者か——50人以上の会社が選任すべき医師にできること](https://bengoshun.com/ja/articles/sangyoi-yakuwari)（繁體中文版: https://bengoshun.com/articles/sangyoi-yakuwari）
+- [「過労死ライン」月80時間——超えたとき会社に何が起きるか](https://bengoshun.com/ja/articles/karoshi-line)（繁體中文版: https://bengoshun.com/articles/karoshi-line）
+- [通勤途中のケガも労災——通勤災害の「合理的な経路」ルール](https://bengoshun.com/ja/articles/tsukin-saigai)（繁體中文版: https://bengoshun.com/articles/tsukin-saigai）
+- [従業員が「職場のストレスでうつ病になった」と労災申請してきたとき、会社はどう対応するか](https://bengoshun.com/ja/articles/seishin-rosai)（繁體中文版: https://bengoshun.com/articles/seishin-rosai）
+- [危険作業の拒否と懲戒——千代田丸事件の枠組み](https://bengoshun.com/ja/articles/kiken-sagyo-kyohi)（繁體中文版: https://bengoshun.com/articles/kiken-sagyo-kyohi）
+- [職場の熱中症対策義務化——2025年6月施行の安衛則改正](https://bengoshun.com/ja/articles/necchusho-taisaku)（繁體中文版: https://bengoshun.com/articles/necchusho-taisaku）
+- [従業員が業務災害で亡くなったとき、会社がすべき手続と見積もるべき賠償額](https://bengoshun.com/ja/articles/rosai-izoku-kyufu)（繁體中文版: https://bengoshun.com/articles/rosai-izoku-kyufu）
+- [社員が仕事中にけが——労災発生時にやるべきこと・絶対にやってはいけないこと](https://bengoshun.com/ja/articles/rosai-taio)（繁體中文版: https://bengoshun.com/articles/rosai-taio）
+- [がん治療と仕事の両立——辞める前に使う制度](https://bengoshun.com/ja/articles/gan-chiryo-ryoritsu)（繁體中文版: https://bengoshun.com/articles/gan-chiryo-ryoritsu）
+- [ストレスチェック、会社の実施義務と「してはいけないこと」——2028年4月から50人未満も義務化](https://bengoshun.com/ja/articles/stress-check)（繁體中文版: https://bengoshun.com/articles/stress-check）
+- [50人の瞬間に義務が爆発する——衛生委員会の設置・毎月開催・議事録、漏れたらどうなる](https://bengoshun.com/ja/articles/eisei-iinkai)（繁體中文版: https://bengoshun.com/articles/eisei-iinkai）
+- [会社はあなたの生命・健康に「安全配慮義務」を負う——過労・労災・職場暴力の賠償の根拠](https://bengoshun.com/ja/articles/anzen-hairyo-gimu)（繁體中文版: https://bengoshun.com/articles/anzen-hairyo-gimu）
+- [労災給付が出ていても賠償請求は来る——会社の電卓：控除できるもの・できないもの](https://bengoshun.com/ja/articles/rosai-minji-chosei)（繁體中文版: https://bengoshun.com/articles/rosai-minji-chosei）
+- [インフルエンザ社員への出勤停止命令と賃金](https://bengoshun.com/ja/articles/influenza-shukkin-teishi)（繁體中文版: https://bengoshun.com/articles/influenza-shukkin-teishi）
+- [会社の安全衛生管理体制——50人・10人の節目と選任義務（経営者のチェックリスト）](https://bengoshun.com/ja/articles/eisei-kanri-taisei)（繁體中文版: https://bengoshun.com/articles/eisei-kanri-taisei）
+- [通勤中の交通事故——労災と加害者賠償の二本立て](https://bengoshun.com/ja/articles/daisansha-koi-saigai)（繁體中文版: https://bengoshun.com/articles/daisansha-koi-saigai）
+- [仕事中のけがで健康保険証を使わせない——会社がやるべき労災手続と「労災かくし」の代価](https://bengoshun.com/ja/articles/rosai-kenpo-tsukaiwake)（繁體中文版: https://bengoshun.com/articles/rosai-kenpo-tsukaiwake）
+- [労災の後遺症——障害等級1〜14級はどう決まり、年金と一時金でいくら違うか](https://bengoshun.com/ja/articles/rosai-shogai-kyufu)（繁體中文版: https://bengoshun.com/articles/rosai-shogai-kyufu）
+- [マイカー通勤規程——単純通勤なら会社は原則免責、ただし管理次第](https://bengoshun.com/ja/articles/mycar-tsukin-kitei)（繁體中文版: https://bengoshun.com/articles/mycar-tsukin-kitei）
+- [健康診断を拒否する従業員への対応——受診義務と受診命令](https://bengoshun.com/ja/articles/kenko-shindan-kyohi)（繁體中文版: https://bengoshun.com/articles/kenko-shindan-kyohi）
+- [様子が明らかにおかしいのに受診を拒む——会社は従業員に医師の受診を命じられるか](https://bengoshun.com/ja/articles/jushin-meirei)（繁體中文版: https://bengoshun.com/articles/jushin-meirei）
+- [従業員が労災で休業——会社が自ら払う3日間、押す印、してはいけない解雇](https://bengoshun.com/ja/articles/rosai-kyugyo-kyufu)（繁體中文版: https://bengoshun.com/articles/rosai-kyugyo-kyufu）
+- [荷物を運んでいてぎっくり腰——業務上腰痛の認定基準（昭和51年基発750号）と会社の腰痛予防対策](https://bengoshun.com/ja/articles/yotsu-rosai)（繁體中文版: https://bengoshun.com/articles/yotsu-rosai）
+- [在宅勤務中のケガは労災になるか——テレワークの労災認定:業務遂行性・業務起因性の判断と会社の管理](https://bengoshun.com/ja/articles/telework-rosai)（繁體中文版: https://bengoshun.com/articles/telework-rosai）
+- [オフィス・店舗の喫煙ルール——健康増進法の原則屋内禁煙と喫煙専用室の設置要件](https://bengoshun.com/ja/articles/judo-kitsuen)（繁體中文版: https://bengoshun.com/articles/judo-kitsuen）
+- [下請の作業員がケガをしたら、発注した当社も賠償？——三菱重工神戸造船所事件と元請の安全配慮義務](https://bengoshun.com/ja/articles/anzen-hairyo-ukeoi)（繁體中文版: https://bengoshun.com/articles/anzen-hairyo-ukeoi）
+- [2社で働く従業員の労災——複数事業労働者の給付合算制度、会社側の注意点](https://bengoshun.com/ja/articles/fukusu-jigyo-rosai)（繁體中文版: https://bengoshun.com/articles/fukusu-jigyo-rosai）
+- [残業80時間超で医師面談——面接指導制度：会社が漏らしやすい義務と罰則](https://bengoshun.com/ja/articles/ishi-mensetsu-shido)（繁體中文版: https://bengoshun.com/articles/ishi-mensetsu-shido）
+
+## ハラスメント／職場騷擾
+- [忘年会での飲酒の強要――東京高判平成25年2月27日と使用者責任](https://bengoshun.com/ja/articles/alcohol-harassment)（繁體中文版: https://bengoshun.com/articles/alcohol-harassment）
+- [就活等セクハラ対策が法律上の義務に——2026年10月施行、面接・説明会・インターン生まで射程（均等法13条）](https://bengoshun.com/ja/articles/shukatsu-sekuhara-gimuka)（繁體中文版: https://bengoshun.com/articles/shukatsu-sekuhara-gimuka）
+- [土下座要求・謝罪文・念書——謝罪要求型カスハラの線引きと刑事責任](https://bengoshun.com/ja/articles/kasuhara-shazai-nensho)（繁體中文版: https://bengoshun.com/articles/kasuhara-shazai-nensho）
+- [カスハラ客への取引拒絶・出入禁止の法律構成](https://bengoshun.com/ja/articles/kasuhara-kyaku-torihiki-kyohi)（繁體中文版: https://bengoshun.com/articles/kasuhara-kyaku-torihiki-kyohi）
+- [ネットに悪評を書かれた・店内撮影を投稿された——ネット型カスハラへの法的対抗手段](https://bengoshun.com/ja/articles/kasuhara-sns-kuchikomi)（繁體中文版: https://bengoshun.com/articles/kasuhara-sns-kuchikomi）
+- [カスハラの現場対応——正当クレームとの線引きと手順](https://bengoshun.com/ja/articles/kasuhara-genba-taio)（繁體中文版: https://bengoshun.com/articles/kasuhara-genba-taio）
+- [カスハラ対策の義務化（2026年10月1日施行）](https://bengoshun.com/ja/articles/kasuhara-taisaku-gimuka)（繁體中文版: https://bengoshun.com/articles/kasuhara-taisaku-gimuka）
+- [カスハラ対策義務化への実装——基本方針・相談窓口・対応マニュアル・研修の作り方](https://bengoshun.com/ja/articles/kasuhara-sodan-madoguchi-taisei)（繁體中文版: https://bengoshun.com/articles/kasuhara-sodan-madoguchi-taisei）
+- [飲み会でのセクハラ発言・誹謗中傷・口裏合わせ——外資金融の懲戒解雇が有効とされた例（東京地判令和8年2月26日）](https://bengoshun.com/ja/articles/hanrei-ms-chokai-kaiko)（繁體中文版: https://bengoshun.com/articles/hanrei-ms-chokai-kaiko）
+- [中小企業にも義務——パワハラ「相談窓口」の設置義務と敗訴リスク](https://bengoshun.com/ja/articles/harassment-madoguchi)（繁體中文版: https://bengoshun.com/articles/harassment-madoguchi）
+- [更衣室に小型カメラが仕掛けられていた——職場の性犯罪：撮影罪・不同意わいせつと会社の義務](https://bengoshun.com/ja/articles/shanai-tosatsu-waisetsu)（繁體中文版: https://bengoshun.com/articles/shanai-tosatsu-waisetsu）
+- [これはパワハラか——厚労省指針の6類型対照表と3要件](https://bengoshun.com/ja/articles/pawahara-6ruikei)（繁體中文版: https://bengoshun.com/articles/pawahara-6ruikei）
+- [セクハラの訴えを受けたら会社は何から始めるか——ハラスメント調査の標準手順](https://bengoshun.com/ja/articles/harassment-chosa)（繁體中文版: https://bengoshun.com/articles/harassment-chosa）
+- [ハラスメント研修は義務か——防止措置義務の中身と、中小企業がやるべき最低限](https://bengoshun.com/ja/articles/harassment-kenshu-gimu)（繁體中文版: https://bengoshun.com/articles/harassment-kenshu-gimu）
+- [「何歳のときに日本に来たの？日本語分かってる？」——国籍を嘲笑する発言はパワハラ](https://bengoshun.com/ja/articles/pawahara-kokuseki)（繁體中文版: https://bengoshun.com/articles/pawahara-kokuseki）
+- [「妊娠したから軽い仕事に——ついでに役職も外す」は違法——マタハラの最高裁ルール](https://bengoshun.com/ja/articles/matahara)（繁體中文版: https://bengoshun.com/articles/matahara）
+- [「上司にパワハラされた」と申告が来たら——会社がやるべき5ステップ](https://bengoshun.com/ja/articles/pawahara-taio-5steps)（繁體中文版: https://bengoshun.com/articles/pawahara-taio-5steps）
+- [「自爆営業」はパワハラ——自腹購入の強要の法的整理](https://bengoshun.com/ja/articles/jibaku-eigyo)（繁體中文版: https://bengoshun.com/articles/jibaku-eigyo）
+- [部下がセクハラ被害に——会社も賠償する「使用者責任」と措置義務](https://bengoshun.com/ja/articles/sekuhara-sekinin)（繁體中文版: https://bengoshun.com/articles/sekuhara-sekinin）
+- [「あなたがパワハラ加害者だ」と言われたら——申告された側の正しい動き方](https://bengoshun.com/ja/articles/kagaisha-taio)（繁體中文版: https://bengoshun.com/articles/kagaisha-taio）
+- [部下が上司を罵倒・集団無視・何かと「パワハラだ」——「逆パワハラ」への会社の対応](https://bengoshun.com/ja/articles/gyaku-pawahara)（繁體中文版: https://bengoshun.com/articles/gyaku-pawahara）
+- [セクハラ加害者の懲戒はどこまで重くできるか——最高裁L館事件が示した量定の基準](https://bengoshun.com/ja/articles/sekuhara-shobun-ryotei)（繁體中文版: https://bengoshun.com/articles/sekuhara-shobun-ryotei）
+
+## 社会保険・給付／社會保險・給付
+- [子が2歳になるまでの時短勤務に、支払われた賃金の最大10%を支給——育児時短就業給付金](https://bengoshun.com/ja/articles/ikuji-jitan-kyufu)（繁體中文版: https://bengoshun.com/articles/ikuji-jitan-kyufu）
+- [昇給しても社会保険料は9月まで変わらない、ではない——随時改定の3要件](https://bengoshun.com/ja/articles/zuiji-kaitei)（繁體中文版: https://bengoshun.com/articles/zuiji-kaitei）
+- [無給の学び直し休暇にも給付がつく——教育訓練休暇給付金と会社の手続](https://bengoshun.com/ja/articles/kyoiku-kunren-kyuka-kyufu)（繁體中文版: https://bengoshun.com/articles/kyoiku-kunren-kyuka-kyufu）
+- [雇用保険の適用拡大——2028年10月1日から「週10時間以上」で被保険者に。会社が今からすべき準備](https://bengoshun.com/ja/articles/koyohoken-tekiyo-kakudai)（繁體中文版: https://bengoshun.com/articles/koyohoken-tekiyo-kakudai）
+- [退職後の健康保険——任意継続・国民健康保険・家族扶養の3択と会社の手続き（健康保険法37条・38条）](https://bengoshun.com/ja/articles/taishokugo-kenpo)（繁體中文版: https://bengoshun.com/articles/taishokugo-kenpo）
+- [育休中の社会保険料免除——14日要件・賞与ルールと令和8年10月新設の国民年金育児免除](https://bengoshun.com/ja/articles/ikukyu-shakaihoken-menjo)（繁體中文版: https://bengoshun.com/articles/ikukyu-shakaihoken-menjo）
+- [社会保険の適用拡大——51人以上から段階的撤廃へ](https://bengoshun.com/ja/articles/shaho-tekiyo-kakudai)（繁體中文版: https://bengoshun.com/articles/shaho-tekiyo-kakudai）
+- [退職後の傷病手当金——「継続給付」の条件](https://bengoshun.com/ja/articles/taishokugo-shobyo-teate)（繁體中文版: https://bengoshun.com/articles/taishokugo-shobyo-teate）
+- [賞与にも社会保険料がかかる——賞与支払届・上限・退職月の賞与、経営者の盲点整理](https://bengoshun.com/ja/articles/shoyo-shahoken)（繁體中文版: https://bengoshun.com/articles/shoyo-shahoken）
+- [ダブルワークの社会保険・雇用保険——両方加入か、片方だけか](https://bengoshun.com/ja/articles/double-work-shaho)（繁體中文版: https://bengoshun.com/articles/double-work-shaho）
+- [算定基礎届（7月1日〜10日）——4・5・6月の給与が1年分の社会保険料を決める](https://bengoshun.com/ja/articles/santei-kiso-todoke)（繁體中文版: https://bengoshun.com/articles/santei-kiso-todoke）
+- [「会社都合退職」で助成金が消える——離職理由と雇用関係助成金の関係](https://bengoshun.com/ja/articles/kaisha-tsugo-joseikin)（繁體中文版: https://bengoshun.com/articles/kaisha-tsugo-joseikin）
+- [育児休業給付——2025年4月からの「実質手取り10割」](https://bengoshun.com/ja/articles/ikuji-kyugyo-kyufu)（繁體中文版: https://bengoshun.com/articles/ikuji-kyugyo-kyufu）
+- [日本で病気になって働けない——「傷病手当金」で給料の3分の2](https://bengoshun.com/ja/articles/shobyo-teate)（繁體中文版: https://bengoshun.com/articles/shobyo-teate）
+- [日台間に社会保障協定はない——駐在員の年金二重負担と脱退一時金](https://bengoshun.com/ja/articles/taiwan-nenkin-nijukanyu)（繁體中文版: https://bengoshun.com/articles/taiwan-nenkin-nijukanyu）
+- [高年齢雇用継続給付——2025年4月からの縮小と実務](https://bengoshun.com/ja/articles/konenrei-keizoku-kyufu)（繁體中文版: https://bengoshun.com/articles/konenrei-keizoku-kyufu）
+- [労働保険未加入のペナルティ——費用徴収制度](https://bengoshun.com/ja/articles/rodohoken-mikanyu-penalty)（繁體中文版: https://bengoshun.com/articles/rodohoken-mikanyu-penalty）
+- [離職票の「離職理由」は適当に書けない——自己都合と会社都合の大差と、争われる理由](https://bengoshun.com/ja/articles/kihon-teate-jukyu)（繁體中文版: https://bengoshun.com/articles/kihon-teate-jukyu）
+- [台湾の親を健保の扶養に入れたい——2020年4月からの国内居住要件](https://bengoshun.com/ja/articles/kenpo-hifuyosha-kokunai-kyoju)（繁體中文版: https://bengoshun.com/articles/kenpo-hifuyosha-kokunai-kyoju）
+- [「配偶者の転勤で辞めざるを得ない」と言われたら——離職票の正しい処理（特定理由離職者）](https://bengoshun.com/ja/articles/haigusha-tenkin-rishoku)（繁體中文版: https://bengoshun.com/articles/haigusha-tenkin-rishoku）
+- [労働保険の年度更新（6月1日〜7月10日）——概算・確定保険料の仕組みと申告漏れの代償](https://bengoshun.com/ja/articles/rodo-hoken-koshin)（繁體中文版: https://bengoshun.com/articles/rodo-hoken-koshin）
+- [社会保険に入れたくない——法人はすべて強制適用です](https://bengoshun.com/ja/articles/shaho-kanyu)（繁體中文版: https://bengoshun.com/articles/shaho-kanyu）
+- [「雇用保険に入れていなかった」が発覚したら——会社のリスクと遡及加入の実務](https://bengoshun.com/ja/articles/koyohoken-mikanyu)（繁體中文版: https://bengoshun.com/articles/koyohoken-mikanyu）
+- [休職中は無給なのに社会保険料は取られる——誰が・どう払う・払えないとき](https://bengoshun.com/ja/articles/kyushoku-shaho-hoken)（繁體中文版: https://bengoshun.com/articles/kyushoku-shaho-hoken）
+- [退職勧奨の面談で使える——「再就職手当」早期転職ほど得になる仕組み](https://bengoshun.com/ja/articles/saishushoku-teate)（繁體中文版: https://bengoshun.com/articles/saishushoku-teate）
+
 ## 採用・雇用契約／招聘・僱用契約
 - [日本で人を雇うときの労働法チェックリスト](https://bengoshun.com/ja/articles/koyo-checklist)（繁體中文版: https://bengoshun.com/articles/koyo-checklist）
 - [日雇派遣の禁止と離職後1年——派遣法35条の4、35条の5と40条の9](https://bengoshun.com/ja/articles/haken-nikkei-kinshi)（繁體中文版: https://bengoshun.com/articles/haken-nikkei-kinshi）
@@ -209,69 +301,6 @@
 - [台湾にいながら日本の財産を相続したら——日本の相続税の課税範囲と10か月の期限](https://bengoshun.com/ja/articles/sozokuzei-hikyojusha)（繁體中文版: https://bengoshun.com/articles/sozokuzei-hikyojusha）
 - [退職金の税金は意外なほど軽い——ただし「あの申告書」を出さないと20%引かれる](https://bengoshun.com/ja/articles/taishokukin-zeikin)（繁體中文版: https://bengoshun.com/articles/taishokukin-zeikin）
 - [契約書に印紙は必要か——印紙税の基本と「電子契約なら印紙不要」の理由](https://bengoshun.com/ja/articles/inshi-denshi-keiyaku)（繁體中文版: https://bengoshun.com/articles/inshi-denshi-keiyaku）
-
-## 社会保険・給付／社會保險・給付
-- [無給の学び直し休暇にも給付がつく——教育訓練休暇給付金と会社の手続](https://bengoshun.com/ja/articles/kyoiku-kunren-kyuka-kyufu)（繁體中文版: https://bengoshun.com/articles/kyoiku-kunren-kyuka-kyufu）
-- [雇用保険の適用拡大——2028年10月1日から「週10時間以上」で被保険者に。会社が今からすべき準備](https://bengoshun.com/ja/articles/koyohoken-tekiyo-kakudai)（繁體中文版: https://bengoshun.com/articles/koyohoken-tekiyo-kakudai）
-- [退職後の健康保険——任意継続・国民健康保険・家族扶養の3択と会社の手続き（健康保険法37条・38条）](https://bengoshun.com/ja/articles/taishokugo-kenpo)（繁體中文版: https://bengoshun.com/articles/taishokugo-kenpo）
-- [育休中の社会保険料免除——14日要件・賞与ルールと令和8年10月新設の国民年金育児免除](https://bengoshun.com/ja/articles/ikukyu-shakaihoken-menjo)（繁體中文版: https://bengoshun.com/articles/ikukyu-shakaihoken-menjo）
-- [社会保険の適用拡大——51人以上から段階的撤廃へ](https://bengoshun.com/ja/articles/shaho-tekiyo-kakudai)（繁體中文版: https://bengoshun.com/articles/shaho-tekiyo-kakudai）
-- [退職後の傷病手当金——「継続給付」の条件](https://bengoshun.com/ja/articles/taishokugo-shobyo-teate)（繁體中文版: https://bengoshun.com/articles/taishokugo-shobyo-teate）
-- [賞与にも社会保険料がかかる——賞与支払届・上限・退職月の賞与、経営者の盲点整理](https://bengoshun.com/ja/articles/shoyo-shahoken)（繁體中文版: https://bengoshun.com/articles/shoyo-shahoken）
-- [ダブルワークの社会保険・雇用保険——両方加入か、片方だけか](https://bengoshun.com/ja/articles/double-work-shaho)（繁體中文版: https://bengoshun.com/articles/double-work-shaho）
-- [算定基礎届（7月1日〜10日）——4・5・6月の給与が1年分の社会保険料を決める](https://bengoshun.com/ja/articles/santei-kiso-todoke)（繁體中文版: https://bengoshun.com/articles/santei-kiso-todoke）
-- [「会社都合退職」で助成金が消える——離職理由と雇用関係助成金の関係](https://bengoshun.com/ja/articles/kaisha-tsugo-joseikin)（繁體中文版: https://bengoshun.com/articles/kaisha-tsugo-joseikin）
-- [育児休業給付——2025年4月からの「実質手取り10割」](https://bengoshun.com/ja/articles/ikuji-kyugyo-kyufu)（繁體中文版: https://bengoshun.com/articles/ikuji-kyugyo-kyufu）
-- [日本で病気になって働けない——「傷病手当金」で給料の3分の2](https://bengoshun.com/ja/articles/shobyo-teate)（繁體中文版: https://bengoshun.com/articles/shobyo-teate）
-- [日台間に社会保障協定はない——駐在員の年金二重負担と脱退一時金](https://bengoshun.com/ja/articles/taiwan-nenkin-nijukanyu)（繁體中文版: https://bengoshun.com/articles/taiwan-nenkin-nijukanyu）
-- [高年齢雇用継続給付——2025年4月からの縮小と実務](https://bengoshun.com/ja/articles/konenrei-keizoku-kyufu)（繁體中文版: https://bengoshun.com/articles/konenrei-keizoku-kyufu）
-- [労働保険未加入のペナルティ——費用徴収制度](https://bengoshun.com/ja/articles/rodohoken-mikanyu-penalty)（繁體中文版: https://bengoshun.com/articles/rodohoken-mikanyu-penalty）
-- [離職票の「離職理由」は適当に書けない——自己都合と会社都合の大差と、争われる理由](https://bengoshun.com/ja/articles/kihon-teate-jukyu)（繁體中文版: https://bengoshun.com/articles/kihon-teate-jukyu）
-- [台湾の親を健保の扶養に入れたい——2020年4月からの国内居住要件](https://bengoshun.com/ja/articles/kenpo-hifuyosha-kokunai-kyoju)（繁體中文版: https://bengoshun.com/articles/kenpo-hifuyosha-kokunai-kyoju）
-- [「配偶者の転勤で辞めざるを得ない」と言われたら——離職票の正しい処理（特定理由離職者）](https://bengoshun.com/ja/articles/haigusha-tenkin-rishoku)（繁體中文版: https://bengoshun.com/articles/haigusha-tenkin-rishoku）
-- [労働保険の年度更新（6月1日〜7月10日）——概算・確定保険料の仕組みと申告漏れの代償](https://bengoshun.com/ja/articles/rodo-hoken-koshin)（繁體中文版: https://bengoshun.com/articles/rodo-hoken-koshin）
-- [社会保険に入れたくない——法人はすべて強制適用です](https://bengoshun.com/ja/articles/shaho-kanyu)（繁體中文版: https://bengoshun.com/articles/shaho-kanyu）
-- [「雇用保険に入れていなかった」が発覚したら——会社のリスクと遡及加入の実務](https://bengoshun.com/ja/articles/koyohoken-mikanyu)（繁體中文版: https://bengoshun.com/articles/koyohoken-mikanyu）
-- [休職中は無給なのに社会保険料は取られる——誰が・どう払う・払えないとき](https://bengoshun.com/ja/articles/kyushoku-shaho-hoken)（繁體中文版: https://bengoshun.com/articles/kyushoku-shaho-hoken）
-- [退職勧奨の面談で使える——「再就職手当」早期転職ほど得になる仕組み](https://bengoshun.com/ja/articles/saishushoku-teate)（繁體中文版: https://bengoshun.com/articles/saishushoku-teate）
-
-## 労災・安全衛生／工傷・安全健康
-- [高年齢者の労災対策が令和8年4月から努力義務に——安衛法62条の2と新指針](https://bengoshun.com/ja/articles/koreisha-anzen)（繁體中文版: https://bengoshun.com/articles/koreisha-anzen）
-- [事業主本人やフリーランスも労災保険に入れる——33条の特別加入の七類型](https://bengoshun.com/ja/articles/rosai-tokubetsu-kanyu)（繁體中文版: https://bengoshun.com/articles/rosai-tokubetsu-kanyu）
-- [雇入れ時の安全衛生教育——2024年４月から全業種で８項目すべてが必要に（安衛則35条）](https://bengoshun.com/ja/articles/yatoire-anzen-kyoiku)（繁體中文版: https://bengoshun.com/articles/yatoire-anzen-kyoiku）
-- [洗浄剤・溶剤を使う会社も「化学物質管理者」の選任が必要——約2,900物質の自律的管理と14日以内の選任義務（安衛則12条の5）](https://bengoshun.com/ja/articles/kagaku-busshitsu-kanrisha)（繁體中文版: https://bengoshun.com/articles/kagaku-busshitsu-kanrisha）
-- [定期健診4項目すべて異常——労災保険の無料精密検査「二次健康診断等給付」と会社の証明義務](https://bengoshun.com/ja/articles/niji-kenshin-kyufu)（繁體中文版: https://bengoshun.com/articles/niji-kenshin-kyufu）
-- [従業員がカスハラでメンタル不調に——労災認定基準と会社の責任](https://bengoshun.com/ja/articles/kasuhara-rosai-nintei)（繁體中文版: https://bengoshun.com/articles/kasuhara-rosai-nintei）
-- [様子がおかしい従業員がいる——メンタル不調への会社の正しい対応順序（受診勧奨・休職・労災・記録）](https://bengoshun.com/ja/articles/mental-fuchosha-taio)（繁體中文版: https://bengoshun.com/articles/mental-fuchosha-taio）
-- [「このけがは健康保険で」は違法の入口——「労災かくし」の構造と対抗法](https://bengoshun.com/ja/articles/rosai-kakushi)（繁體中文版: https://bengoshun.com/articles/rosai-kakushi）
-- [「産業医」は誰の医者か——50人以上の会社が選任すべき医師にできること](https://bengoshun.com/ja/articles/sangyoi-yakuwari)（繁體中文版: https://bengoshun.com/articles/sangyoi-yakuwari）
-- [「過労死ライン」月80時間——超えたとき会社に何が起きるか](https://bengoshun.com/ja/articles/karoshi-line)（繁體中文版: https://bengoshun.com/articles/karoshi-line）
-- [通勤途中のケガも労災——通勤災害の「合理的な経路」ルール](https://bengoshun.com/ja/articles/tsukin-saigai)（繁體中文版: https://bengoshun.com/articles/tsukin-saigai）
-- [従業員が「職場のストレスでうつ病になった」と労災申請してきたとき、会社はどう対応するか](https://bengoshun.com/ja/articles/seishin-rosai)（繁體中文版: https://bengoshun.com/articles/seishin-rosai）
-- [危険作業の拒否と懲戒——千代田丸事件の枠組み](https://bengoshun.com/ja/articles/kiken-sagyo-kyohi)（繁體中文版: https://bengoshun.com/articles/kiken-sagyo-kyohi）
-- [職場の熱中症対策義務化——2025年6月施行の安衛則改正](https://bengoshun.com/ja/articles/necchusho-taisaku)（繁體中文版: https://bengoshun.com/articles/necchusho-taisaku）
-- [従業員が業務災害で亡くなったとき、会社がすべき手続と見積もるべき賠償額](https://bengoshun.com/ja/articles/rosai-izoku-kyufu)（繁體中文版: https://bengoshun.com/articles/rosai-izoku-kyufu）
-- [社員が仕事中にけが——労災発生時にやるべきこと・絶対にやってはいけないこと](https://bengoshun.com/ja/articles/rosai-taio)（繁體中文版: https://bengoshun.com/articles/rosai-taio）
-- [がん治療と仕事の両立——辞める前に使う制度](https://bengoshun.com/ja/articles/gan-chiryo-ryoritsu)（繁體中文版: https://bengoshun.com/articles/gan-chiryo-ryoritsu）
-- [ストレスチェック、会社の実施義務と「してはいけないこと」——2028年4月から50人未満も義務化](https://bengoshun.com/ja/articles/stress-check)（繁體中文版: https://bengoshun.com/articles/stress-check）
-- [50人の瞬間に義務が爆発する——衛生委員会の設置・毎月開催・議事録、漏れたらどうなる](https://bengoshun.com/ja/articles/eisei-iinkai)（繁體中文版: https://bengoshun.com/articles/eisei-iinkai）
-- [会社はあなたの生命・健康に「安全配慮義務」を負う——過労・労災・職場暴力の賠償の根拠](https://bengoshun.com/ja/articles/anzen-hairyo-gimu)（繁體中文版: https://bengoshun.com/articles/anzen-hairyo-gimu）
-- [労災給付が出ていても賠償請求は来る——会社の電卓：控除できるもの・できないもの](https://bengoshun.com/ja/articles/rosai-minji-chosei)（繁體中文版: https://bengoshun.com/articles/rosai-minji-chosei）
-- [インフルエンザ社員への出勤停止命令と賃金](https://bengoshun.com/ja/articles/influenza-shukkin-teishi)（繁體中文版: https://bengoshun.com/articles/influenza-shukkin-teishi）
-- [会社の安全衛生管理体制——50人・10人の節目と選任義務（経営者のチェックリスト）](https://bengoshun.com/ja/articles/eisei-kanri-taisei)（繁體中文版: https://bengoshun.com/articles/eisei-kanri-taisei）
-- [通勤中の交通事故——労災と加害者賠償の二本立て](https://bengoshun.com/ja/articles/daisansha-koi-saigai)（繁體中文版: https://bengoshun.com/articles/daisansha-koi-saigai）
-- [仕事中のけがで健康保険証を使わせない——会社がやるべき労災手続と「労災かくし」の代価](https://bengoshun.com/ja/articles/rosai-kenpo-tsukaiwake)（繁體中文版: https://bengoshun.com/articles/rosai-kenpo-tsukaiwake）
-- [労災の後遺症——障害等級1〜14級はどう決まり、年金と一時金でいくら違うか](https://bengoshun.com/ja/articles/rosai-shogai-kyufu)（繁體中文版: https://bengoshun.com/articles/rosai-shogai-kyufu）
-- [マイカー通勤規程——単純通勤なら会社は原則免責、ただし管理次第](https://bengoshun.com/ja/articles/mycar-tsukin-kitei)（繁體中文版: https://bengoshun.com/articles/mycar-tsukin-kitei）
-- [健康診断を拒否する従業員への対応——受診義務と受診命令](https://bengoshun.com/ja/articles/kenko-shindan-kyohi)（繁體中文版: https://bengoshun.com/articles/kenko-shindan-kyohi）
-- [様子が明らかにおかしいのに受診を拒む——会社は従業員に医師の受診を命じられるか](https://bengoshun.com/ja/articles/jushin-meirei)（繁體中文版: https://bengoshun.com/articles/jushin-meirei）
-- [従業員が労災で休業——会社が自ら払う3日間、押す印、してはいけない解雇](https://bengoshun.com/ja/articles/rosai-kyugyo-kyufu)（繁體中文版: https://bengoshun.com/articles/rosai-kyugyo-kyufu）
-- [荷物を運んでいてぎっくり腰——業務上腰痛の認定基準（昭和51年基発750号）と会社の腰痛予防対策](https://bengoshun.com/ja/articles/yotsu-rosai)（繁體中文版: https://bengoshun.com/articles/yotsu-rosai）
-- [在宅勤務中のケガは労災になるか——テレワークの労災認定:業務遂行性・業務起因性の判断と会社の管理](https://bengoshun.com/ja/articles/telework-rosai)（繁體中文版: https://bengoshun.com/articles/telework-rosai）
-- [オフィス・店舗の喫煙ルール——健康増進法の原則屋内禁煙と喫煙専用室の設置要件](https://bengoshun.com/ja/articles/judo-kitsuen)（繁體中文版: https://bengoshun.com/articles/judo-kitsuen）
-- [下請の作業員がケガをしたら、発注した当社も賠償？——三菱重工神戸造船所事件と元請の安全配慮義務](https://bengoshun.com/ja/articles/anzen-hairyo-ukeoi)（繁體中文版: https://bengoshun.com/articles/anzen-hairyo-ukeoi）
-- [2社で働く従業員の労災——複数事業労働者の給付合算制度、会社側の注意点](https://bengoshun.com/ja/articles/fukusu-jigyo-rosai)（繁體中文版: https://bengoshun.com/articles/fukusu-jigyo-rosai）
-- [残業80時間超で医師面談——面接指導制度：会社が漏らしやすい義務と罰則](https://bengoshun.com/ja/articles/ishi-mensetsu-shido)（繁體中文版: https://bengoshun.com/articles/ishi-mensetsu-shido）
 
 ## 賃金・残業代・退職金／工資・加班費
 - [急に金が必要だと言われたとき給料日まで待たせてよいか——労基法25条の非常時払](https://bengoshun.com/ja/articles/hijoji-barai)（繁體中文版: https://bengoshun.com/articles/hijoji-barai）
@@ -516,29 +545,6 @@
 - [経営者保証ガイドライン——社長の個人保証は外せる](https://bengoshun.com/ja/articles/keieisha-hosho-guideline)（繁體中文版: https://bengoshun.com/articles/keieisha-hosho-guideline）
 - [訴訟なしで強制執行——公正証書（執行証書）の活用法](https://bengoshun.com/ja/articles/kosei-shosho)（繁體中文版: https://bengoshun.com/articles/kosei-shosho）
 - [日本企業を買収する前に必須の労務デューデリジェンス（労務DD）——未払残業代という地雷の見つけ方](https://bengoshun.com/ja/articles/roumu-dd)（繁體中文版: https://bengoshun.com/articles/roumu-dd）
-
-## ハラスメント／職場騷擾
-- [就活等セクハラ対策が法律上の義務に——2026年10月施行、面接・説明会・インターン生まで射程（均等法13条）](https://bengoshun.com/ja/articles/shukatsu-sekuhara-gimuka)（繁體中文版: https://bengoshun.com/articles/shukatsu-sekuhara-gimuka）
-- [土下座要求・謝罪文・念書——謝罪要求型カスハラの線引きと刑事責任](https://bengoshun.com/ja/articles/kasuhara-shazai-nensho)（繁體中文版: https://bengoshun.com/articles/kasuhara-shazai-nensho）
-- [カスハラ客への取引拒絶・出入禁止の法律構成](https://bengoshun.com/ja/articles/kasuhara-kyaku-torihiki-kyohi)（繁體中文版: https://bengoshun.com/articles/kasuhara-kyaku-torihiki-kyohi）
-- [ネットに悪評を書かれた・店内撮影を投稿された——ネット型カスハラへの法的対抗手段](https://bengoshun.com/ja/articles/kasuhara-sns-kuchikomi)（繁體中文版: https://bengoshun.com/articles/kasuhara-sns-kuchikomi）
-- [カスハラの現場対応——正当クレームとの線引きと手順](https://bengoshun.com/ja/articles/kasuhara-genba-taio)（繁體中文版: https://bengoshun.com/articles/kasuhara-genba-taio）
-- [カスハラ対策の義務化（2026年10月1日施行）](https://bengoshun.com/ja/articles/kasuhara-taisaku-gimuka)（繁體中文版: https://bengoshun.com/articles/kasuhara-taisaku-gimuka）
-- [カスハラ対策義務化への実装——基本方針・相談窓口・対応マニュアル・研修の作り方](https://bengoshun.com/ja/articles/kasuhara-sodan-madoguchi-taisei)（繁體中文版: https://bengoshun.com/articles/kasuhara-sodan-madoguchi-taisei）
-- [飲み会でのセクハラ発言・誹謗中傷・口裏合わせ——外資金融の懲戒解雇が有効とされた例（東京地判令和8年2月26日）](https://bengoshun.com/ja/articles/hanrei-ms-chokai-kaiko)（繁體中文版: https://bengoshun.com/articles/hanrei-ms-chokai-kaiko）
-- [中小企業にも義務——パワハラ「相談窓口」の設置義務と敗訴リスク](https://bengoshun.com/ja/articles/harassment-madoguchi)（繁體中文版: https://bengoshun.com/articles/harassment-madoguchi）
-- [更衣室に小型カメラが仕掛けられていた——職場の性犯罪：撮影罪・不同意わいせつと会社の義務](https://bengoshun.com/ja/articles/shanai-tosatsu-waisetsu)（繁體中文版: https://bengoshun.com/articles/shanai-tosatsu-waisetsu）
-- [これはパワハラか——厚労省指針の6類型対照表と3要件](https://bengoshun.com/ja/articles/pawahara-6ruikei)（繁體中文版: https://bengoshun.com/articles/pawahara-6ruikei）
-- [セクハラの訴えを受けたら会社は何から始めるか——ハラスメント調査の標準手順](https://bengoshun.com/ja/articles/harassment-chosa)（繁體中文版: https://bengoshun.com/articles/harassment-chosa）
-- [ハラスメント研修は義務か——防止措置義務の中身と、中小企業がやるべき最低限](https://bengoshun.com/ja/articles/harassment-kenshu-gimu)（繁體中文版: https://bengoshun.com/articles/harassment-kenshu-gimu）
-- [「何歳のときに日本に来たの？日本語分かってる？」——国籍を嘲笑する発言はパワハラ](https://bengoshun.com/ja/articles/pawahara-kokuseki)（繁體中文版: https://bengoshun.com/articles/pawahara-kokuseki）
-- [「妊娠したから軽い仕事に——ついでに役職も外す」は違法——マタハラの最高裁ルール](https://bengoshun.com/ja/articles/matahara)（繁體中文版: https://bengoshun.com/articles/matahara）
-- [「上司にパワハラされた」と申告が来たら——会社がやるべき5ステップ](https://bengoshun.com/ja/articles/pawahara-taio-5steps)（繁體中文版: https://bengoshun.com/articles/pawahara-taio-5steps）
-- [「自爆営業」はパワハラ——自腹購入の強要の法的整理](https://bengoshun.com/ja/articles/jibaku-eigyo)（繁體中文版: https://bengoshun.com/articles/jibaku-eigyo）
-- [部下がセクハラ被害に——会社も賠償する「使用者責任」と措置義務](https://bengoshun.com/ja/articles/sekuhara-sekinin)（繁體中文版: https://bengoshun.com/articles/sekuhara-sekinin）
-- [「あなたがパワハラ加害者だ」と言われたら——申告された側の正しい動き方](https://bengoshun.com/ja/articles/kagaisha-taio)（繁體中文版: https://bengoshun.com/articles/kagaisha-taio）
-- [部下が上司を罵倒・集団無視・何かと「パワハラだ」——「逆パワハラ」への会社の対応](https://bengoshun.com/ja/articles/gyaku-pawahara)（繁體中文版: https://bengoshun.com/articles/gyaku-pawahara）
-- [セクハラ加害者の懲戒はどこまで重くできるか——最高裁L館事件が示した量定の基準](https://bengoshun.com/ja/articles/sekuhara-shobun-ryotei)（繁體中文版: https://bengoshun.com/articles/sekuhara-shobun-ryotei）
 
 ## 外国人の労務管理／外國人勞務
 - [「失踪が怖いから会社がパスポートを保管」——2025年東京高裁：違法](https://bengoshun.com/ja/articles/passport-hokan)（繁體中文版: https://bengoshun.com/articles/passport-hokan）
