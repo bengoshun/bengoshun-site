@@ -33,6 +33,7 @@
 - [子が2歳になるまでの時短勤務に、支払われた賃金の最大10%を支給——育児時短就業給付金](https://bengoshun.com/ja/articles/ikuji-jitan-kyufu)（繁體中文版: https://bengoshun.com/articles/ikuji-jitan-kyufu）
 - [昇給しても社会保険料は9月まで変わらない、ではない——随時改定の3要件](https://bengoshun.com/ja/articles/zuiji-kaitei)（繁體中文版: https://bengoshun.com/articles/zuiji-kaitei）
 - [無給の学び直し休暇にも給付がつく——教育訓練休暇給付金と会社の手続](https://bengoshun.com/ja/articles/kyoiku-kunren-kyuka-kyufu)（繁體中文版: https://bengoshun.com/articles/kyoiku-kunren-kyuka-kyufu）
+- [出産のときに健康保険から支給される給付——出産育児一時金50万円と出産手当金の算定](https://bengoshun.com/ja/articles/shussan-ikuji-ichijikin)（繁體中文版: https://bengoshun.com/articles/shussan-ikuji-ichijikin）
 - [雇用保険の適用拡大——2028年10月1日から「週10時間以上」で被保険者に。会社が今からすべき準備](https://bengoshun.com/ja/articles/koyohoken-tekiyo-kakudai)（繁體中文版: https://bengoshun.com/articles/koyohoken-tekiyo-kakudai）
 - [退職後の健康保険——任意継続・国民健康保険・家族扶養の3択と会社の手続き（健康保険法37条・38条）](https://bengoshun.com/ja/articles/taishokugo-kenpo)（繁體中文版: https://bengoshun.com/articles/taishokugo-kenpo）
 - [育休中の社会保険料免除——14日要件・賞与ルールと令和8年10月新設の国民年金育児免除](https://bengoshun.com/ja/articles/ikukyu-shakaihoken-menjo)（繁體中文版: https://bengoshun.com/articles/ikukyu-shakaihoken-menjo）
@@ -123,6 +124,7 @@
 
 ## 採用・雇用契約／招聘・僱用契約
 - [日本で人を雇うときの労働法チェックリスト](https://bengoshun.com/ja/articles/koyo-checklist)（繁體中文版: https://bengoshun.com/articles/koyo-checklist）
+- [派遣先が講ずべき措置——労働者派遣法26条、40条から42条と責任分担](https://bengoshun.com/ja/articles/hakensaki-gimu)（繁體中文版: https://bengoshun.com/articles/hakensaki-gimu）
 - [日雇派遣の禁止と離職後1年——派遣法35条の4、35条の5と40条の9](https://bengoshun.com/ja/articles/haken-nikkei-kinshi)（繁體中文版: https://bengoshun.com/articles/haken-nikkei-kinshi）
 - [紹介料を賃金から取ることは刑事罰の対象——労基法6条の中間搾取の排除](https://bengoshun.com/ja/articles/chukan-sakushu)（繁體中文版: https://bengoshun.com/articles/chukan-sakushu）
 - [有期労働契約は最長何年まで結べるか——労基法14条の3年・5年の上限と、1年経過後の退職の自由](https://bengoshun.com/ja/articles/keiyaku-kikan-jogen)（繁體中文版: https://bengoshun.com/articles/keiyaku-kikan-jogen）
@@ -303,7 +305,24 @@
 - [退職金の税金は意外なほど軽い——ただし「あの申告書」を出さないと20%引かれる](https://bengoshun.com/ja/articles/taishokukin-zeikin)（繁體中文版: https://bengoshun.com/articles/taishokukin-zeikin）
 - [契約書に印紙は必要か——印紙税の基本と「電子契約なら印紙不要」の理由](https://bengoshun.com/ja/articles/inshi-denshi-keiyaku)（繁體中文版: https://bengoshun.com/articles/inshi-denshi-keiyaku）
 
+## 労使紛争対応／勞動糾紛對應
+- [支払督促を2週間放置してはならない——民事訴訟法382条以下と令和8年の電子申立て](https://bengoshun.com/ja/articles/shiharai-tokusoku)（繁體中文版: https://bengoshun.com/articles/shiharai-tokusoku）
+- [敗訴額が2倍になる——残業代訴訟の「付加金」とは](https://bengoshun.com/ja/articles/fukakin)（繁體中文版: https://bengoshun.com/articles/fukakin）
+- [和解の口外禁止条項——設計と限界](https://bengoshun.com/ja/articles/wakai-kogai-kinshi)（繁體中文版: https://bengoshun.com/articles/wakai-kogai-kinshi）
+- [労基署への申告のしかた——労基法104条と報復の禁止](https://bengoshun.com/ja/articles/rokisho-shinkoku)（繁體中文版: https://bengoshun.com/articles/rokisho-shinkoku）
+- [労働局から「あっせん開始通知書」が届いた——参加するかどうかが、この後半年のコストを決める](https://bengoshun.com/ja/articles/rodokyoku-assen)（繁體中文版: https://bengoshun.com/articles/rodokyoku-assen）
+- [顧問弁護士の使い方——費用相場と活用法](https://bengoshun.com/ja/articles/komon-bengoshi-tsukaikata)（繁體中文版: https://bengoshun.com/articles/komon-bengoshi-tsukaikata）
+- [労働基準監督署の調査が来たら——正しい初動と是正勧告への対応](https://bengoshun.com/ja/articles/rokisho-chosa)（繁體中文版: https://bengoshun.com/articles/rokisho-chosa）
+- [労働審判を申し立てられたら——会社に残された時間は約1か月](https://bengoshun.com/ja/articles/rodo-shinpan)（繁體中文版: https://bengoshun.com/articles/rodo-shinpan）
+- [従業員から訴えられたらどうなるか——労働審判・訴訟の流れと費用（会社側）](https://bengoshun.com/ja/articles/rodo-sosho-nagare-hiyo)（繁體中文版: https://bengoshun.com/articles/rodo-sosho-nagare-hiyo）
+- [労基法違反の罰則と書類送検・企業名公表](https://bengoshun.com/ja/articles/rokiho-ihan-bassoku)（繁體中文版: https://bengoshun.com/articles/rokiho-ihan-bassoku）
+- [社労士と弁護士、労務問題はどちらに相談するか——分業・費用・選び間違いの代償](https://bengoshun.com/ja/articles/sharoshi-bengoshi)（繁體中文版: https://bengoshun.com/articles/sharoshi-bengoshi）
+- [解決金の相場はどう見るか——金額を動かす要素と和解設計](https://bengoshun.com/ja/articles/kaiketsukin-soba)（繁體中文版: https://bengoshun.com/articles/kaiketsukin-soba）
+- [元従業員から残業代請求の内容証明が届いたら——放置が最悪の選択である理由](https://bengoshun.com/ja/articles/naiyoshomei-zangyodai)（繁體中文版: https://bengoshun.com/articles/naiyoshomei-zangyodai）
+- [従業員の秘密録音——日本の裁判所では証拠として採用され得ます](https://bengoshun.com/ja/articles/himitsu-rokuon)（繁體中文版: https://bengoshun.com/articles/himitsu-rokuon）
+
 ## 賃金・残業代・退職金／工資・加班費
+- [割増賃金の基礎から除外できるのは7種類だけ——労働基準法37条5項と労働基準法施行規則21条](https://bengoshun.com/ja/articles/warimashi-jogai-teate)（繁體中文版: https://bengoshun.com/articles/warimashi-jogai-teate）
 - [急に金が必要だと言われたとき給料日まで待たせてよいか——労基法25条の非常時払](https://bengoshun.com/ja/articles/hijoji-barai)（繁體中文版: https://bengoshun.com/articles/hijoji-barai）
 - [日付をまたぐ勤務の割増賃金——「2暦日1勤務」と休日の切り方は違う](https://bengoshun.com/ja/articles/nikkin-2rekijitsu)（繁體中文版: https://bengoshun.com/articles/nikkin-2rekijitsu）
 - [歩合給には「保障給」が必要——労基法27条は定めないだけで違反になる](https://bengoshun.com/ja/articles/hoshokyu-dekidaka)（繁體中文版: https://bengoshun.com/articles/hoshokyu-dekidaka）
@@ -656,18 +675,3 @@
 - [従業員の在留期間更新が不許可になったら——30日で勝負する対応手順](https://bengoshun.com/ja/articles/koshin-fukyoka)（繁體中文版: https://bengoshun.com/articles/koshin-fukyoka）
 - [従業員の就労ビザ更新——会社はどこまで支援すべきか](https://bengoshun.com/ja/articles/visa-koshin-shien)（繁體中文版: https://bengoshun.com/articles/visa-koshin-shien）
 - [技能実習生の受入れ——現行ルールと「育成就労」移行前の注意点](https://bengoshun.com/ja/articles/ginou-jisshu-ukeire)（繁體中文版: https://bengoshun.com/articles/ginou-jisshu-ukeire）
-
-## 労使紛争対応／勞動糾紛對應
-- [敗訴額が2倍になる——残業代訴訟の「付加金」とは](https://bengoshun.com/ja/articles/fukakin)（繁體中文版: https://bengoshun.com/articles/fukakin）
-- [和解の口外禁止条項——設計と限界](https://bengoshun.com/ja/articles/wakai-kogai-kinshi)（繁體中文版: https://bengoshun.com/articles/wakai-kogai-kinshi）
-- [労基署への申告のしかた——労基法104条と報復の禁止](https://bengoshun.com/ja/articles/rokisho-shinkoku)（繁體中文版: https://bengoshun.com/articles/rokisho-shinkoku）
-- [労働局から「あっせん開始通知書」が届いた——参加するかどうかが、この後半年のコストを決める](https://bengoshun.com/ja/articles/rodokyoku-assen)（繁體中文版: https://bengoshun.com/articles/rodokyoku-assen）
-- [顧問弁護士の使い方——費用相場と活用法](https://bengoshun.com/ja/articles/komon-bengoshi-tsukaikata)（繁體中文版: https://bengoshun.com/articles/komon-bengoshi-tsukaikata）
-- [労働基準監督署の調査が来たら——正しい初動と是正勧告への対応](https://bengoshun.com/ja/articles/rokisho-chosa)（繁體中文版: https://bengoshun.com/articles/rokisho-chosa）
-- [労働審判を申し立てられたら——会社に残された時間は約1か月](https://bengoshun.com/ja/articles/rodo-shinpan)（繁體中文版: https://bengoshun.com/articles/rodo-shinpan）
-- [従業員から訴えられたらどうなるか——労働審判・訴訟の流れと費用（会社側）](https://bengoshun.com/ja/articles/rodo-sosho-nagare-hiyo)（繁體中文版: https://bengoshun.com/articles/rodo-sosho-nagare-hiyo）
-- [労基法違反の罰則と書類送検・企業名公表](https://bengoshun.com/ja/articles/rokiho-ihan-bassoku)（繁體中文版: https://bengoshun.com/articles/rokiho-ihan-bassoku）
-- [社労士と弁護士、労務問題はどちらに相談するか——分業・費用・選び間違いの代償](https://bengoshun.com/ja/articles/sharoshi-bengoshi)（繁體中文版: https://bengoshun.com/articles/sharoshi-bengoshi）
-- [解決金の相場はどう見るか——金額を動かす要素と和解設計](https://bengoshun.com/ja/articles/kaiketsukin-soba)（繁體中文版: https://bengoshun.com/articles/kaiketsukin-soba）
-- [元従業員から残業代請求の内容証明が届いたら——放置が最悪の選択である理由](https://bengoshun.com/ja/articles/naiyoshomei-zangyodai)（繁體中文版: https://bengoshun.com/articles/naiyoshomei-zangyodai）
-- [従業員の秘密録音——日本の裁判所では証拠として採用され得ます](https://bengoshun.com/ja/articles/himitsu-rokuon)（繁體中文版: https://bengoshun.com/articles/himitsu-rokuon）
