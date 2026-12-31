@@ -28,6 +28,148 @@
 - [解決事例](https://bengoshun.com/ja/cases)
 - [お知らせ](https://bengoshun.com/ja/news)
 
+## 情報・個人情報・知財／資訊・個資・智財
+- [健康情報取扱規程——安衛法104条と規程に定めるべき9項目](https://bengoshun.com/ja/articles/kenko-joho-kitei)（繁體中文版: https://bengoshun.com/articles/kenko-joho-kitei）
+- [従業員から人事評価の資料を出せと言われたとき——開示請求を断れる範囲](https://bengoshun.com/ja/articles/kaiji-seikyu-jinji)（繁體中文版: https://bengoshun.com/articles/kaiji-seikyu-jinji）
+- [従業員が作ったものの著作権は会社のものか——著作権法15条の職務著作](https://bengoshun.com/ja/articles/shokumu-chosakuken)（繁體中文版: https://bengoshun.com/articles/shokumu-chosakuken）
+- [中国本社への従業員データ送信に「本人同意」は必要か——個情法28条の越境移転規制と実務対応](https://bengoshun.com/ja/articles/kojinjoho-kaigai-iten)（繁體中文版: https://bengoshun.com/articles/kojinjoho-kaigai-iten）
+- [令和8年個人情報保護法改正——2027年1月施行の刑事罰強化と両罰リスク](https://bengoshun.com/ja/articles/kojinjoho-r8-keibatsu)（繁體中文版: https://bengoshun.com/articles/kojinjoho-r8-keibatsu）
+- [従業員が顧客名簿を持ち出した——内部者による情報持ち出しへの対策](https://bengoshun.com/ja/articles/jugyoin-data-mochidashi)（繁體中文版: https://bengoshun.com/articles/jugyoin-data-mochidashi）
+- [従業員が開発した技術・書いたプログラムは誰のものか——職務発明と職務著作](https://bengoshun.com/ja/articles/shokumu-hatsumei)（繁體中文版: https://bengoshun.com/articles/shokumu-hatsumei）
+- [個人データ漏えいの損害賠償——判例と相場](https://bengoshun.com/ja/articles/kojinjoho-roei-baisho)（繁體中文版: https://bengoshun.com/articles/kojinjoho-roei-baisho）
+- [個人データ漏えい時の初動対応——報告・通知義務](https://bengoshun.com/ja/articles/kojinjoho-roei-shodo)（繁體中文版: https://bengoshun.com/articles/kojinjoho-roei-shodo）
+- [発信者情報開示請求——2022年10月からの新制度と時間との勝負](https://bengoshun.com/ja/articles/hasshinsha-joho-kaiji)（繁體中文版: https://bengoshun.com/articles/hasshinsha-joho-kaiji）
+- [NDA（秘密保持契約）の実務——「結んだのに使えない」を防ぐ](https://bengoshun.com/ja/articles/nda-jitsumu)（繁體中文版: https://bengoshun.com/articles/nda-jitsumu）
+- [顧客名簿を持って転職された——「営業秘密」として守れる条件](https://bengoshun.com/ja/articles/eigyo-himitsu)（繁體中文版: https://bengoshun.com/articles/eigyo-himitsu）
+- [個人情報保護法の中小企業実務——「うちは小さいから」は通用しない](https://bengoshun.com/ja/articles/kojinjoho-chusho-jitsumu)（繁體中文版: https://bengoshun.com/articles/kojinjoho-chusho-jitsumu）
+- [従業員のSNS炎上・情報漏えい対策——私的アカウントはどこまで規制できるか、規程の書き方](https://bengoshun.com/ja/articles/sns-joho-kitei)（繁體中文版: https://bengoshun.com/articles/sns-joho-kitei）
+- [生成AIの業務利用ルール——入力と出力の二つのリスク](https://bengoshun.com/ja/articles/seisei-ai-gyomu-riyo)（繁體中文版: https://bengoshun.com/articles/seisei-ai-gyomu-riyo）
+- [秘密保持誓約書の正しい取り方——入社時・在職中・退職時の三段構え](https://bengoshun.com/ja/articles/himitsu-hoji-seiyakusho)（繁體中文版: https://bengoshun.com/articles/himitsu-hoji-seiyakusho）
+- [職場の監視カメラはどこまで許されるか——更衣室は不可、休憩室も厳しく審査される](https://bengoshun.com/ja/articles/shokuba-kanshi-camera)（繁體中文版: https://bengoshun.com/articles/shokuba-kanshi-camera）
+- [企業SNSと著作権——画像・フォントの落とし穴](https://bengoshun.com/ja/articles/kaisha-sns-chosakuken)（繁體中文版: https://bengoshun.com/articles/kaisha-sns-chosakuken）
+- [社名・店名・ブランドの守り方——商号登記と商標登録は別物です](https://bengoshun.com/ja/articles/shogo-shohyo-hogo)（繁體中文版: https://bengoshun.com/articles/shogo-shohyo-hogo）
+- [Googleマップの悪質口コミ——削除請求の手順と禁じ手](https://bengoshun.com/ja/articles/google-kuchikomi-sakujo)（繁體中文版: https://bengoshun.com/articles/google-kuchikomi-sakujo）
+- [病歴・健康情報のプライバシー——無断HIV検査・解雇の裁判例](https://bengoshun.com/ja/articles/byoreki-privacy)（繁體中文版: https://bengoshun.com/articles/byoreki-privacy）
+- [従業員の会社メールを見てもいいのか——社内調査におけるモニタリングの限界](https://bengoshun.com/ja/articles/monitoring-chosa)（繁體中文版: https://bengoshun.com/articles/monitoring-chosa）
+
+## 会社経営・契約／公司經營・契約
+- [決算から2か月——法人税の申告期限の延長特例と消費税とのずれ](https://bengoshun.com/ja/articles/hojinzei-shinkoku-kigen)（繁體中文版: https://bengoshun.com/articles/hojinzei-shinkoku-kigen）
+- [12月1日施行・改正公益通報者保護法——通報後1年以内の解雇・懲戒は報復と推定、退職合意書の「通報しない」条項は無効に](https://bengoshun.com/ja/articles/koueki-tsuho-kaisei-shiko)（繁體中文版: https://bengoshun.com/articles/koueki-tsuho-kaisei-shiko）
+- [資本金はいくらにすべきか——1円でも設立できるが、すべきではない](https://bengoshun.com/ja/articles/shihonkin-ikura)（繁體中文版: https://bengoshun.com/articles/shihonkin-ikura）
+- [ハンコを押す前の5分チェック——中小企業の契約書レビューの基本](https://bengoshun.com/ja/articles/keiyakusho-check)（繁體中文版: https://bengoshun.com/articles/keiyakusho-check）
+- [役員の解任と損害賠償——会社法339条の「正当な理由」](https://bengoshun.com/ja/articles/yakuin-kainin)（繁體中文版: https://bengoshun.com/articles/yakuin-kainin）
+- [「取締役」の肩書を付ければ残業代は不要か——名ばかり取締役の労働者性](https://bengoshun.com/ja/articles/nabakari-torishimariyaku)（繁體中文版: https://bengoshun.com/articles/nabakari-torishimariyaku）
+- [中小受託取引適正化法（旧下請法）——2026年1月施行の要点](https://bengoshun.com/ja/articles/shitauke-torihiki-tekiseika)（繁體中文版: https://bengoshun.com/articles/shitauke-torihiki-tekiseika）
+- [社長の急死——会社に起きることと直ちにすべきこと](https://bengoshun.com/ja/articles/shacho-kyushi)（繁體中文版: https://bengoshun.com/articles/shacho-kyushi）
+- [社内の通報窓口と公益通報者保護法——2025年改正で「通報者捜し」が禁止に](https://bengoshun.com/ja/articles/naibu-tsuho)（繁體中文版: https://bengoshun.com/articles/naibu-tsuho）
+- [執行役員制度——会社法上の役員ではない。雇用型・委任型の区別と「解任」の落とし穴](https://bengoshun.com/ja/articles/shikko-yakuin)（繁體中文版: https://bengoshun.com/articles/shikko-yakuin）
+- [取締役の善管注意義務と経営判断原則——失敗した投資は賠償ものか](https://bengoshun.com/ja/articles/zenkan-chui-gimu)（繁體中文版: https://bengoshun.com/articles/zenkan-chui-gimu）
+- [株式会社か合同会社か——日本で起業するときの会社形態の選び方](https://bengoshun.com/ja/articles/kk-vs-gk)（繁體中文版: https://bengoshun.com/articles/kk-vs-gk）
+- [取引先が倒産したら——債権回収の最後の機会と禁じ手](https://bengoshun.com/ja/articles/torihikisaki-tosan)（繁體中文版: https://bengoshun.com/articles/torihikisaki-tosan）
+- [相手が財産を隠しそうだ——訴訟の前に「仮差押え」で凍結する（民事保全）](https://bengoshun.com/ja/articles/minji-hozen)（繁體中文版: https://bengoshun.com/articles/minji-hozen）
+- [通販サイトの特定商取引法表記——漏れ・虚偽のリスク](https://bengoshun.com/ja/articles/tokushoho-hyoki)（繁體中文版: https://bengoshun.com/articles/tokushoho-hyoki）
+- [取締役会非設置会社の運営——取締役1人でも会社はできる。ただしルールが設置会社と違う](https://bengoshun.com/ja/articles/torishimariyakukai-hisecchi)（繁體中文版: https://bengoshun.com/articles/torishimariyakukai-hisecchi）
+- [会社設立の流れ——定款認証から登記まで](https://bengoshun.com/ja/articles/kaisha-setsuritsu-nagare)（繁體中文版: https://bengoshun.com/articles/kaisha-setsuritsu-nagare）
+- [景品表示法の実務——優良誤認・有利誤認・ステマ規制](https://bengoshun.com/ja/articles/keihin-hyojiho)（繁體中文版: https://bengoshun.com/articles/keihin-hyojiho）
+- [反社チェックと暴排条項——「知らなかった」で済むとは限りません](https://bengoshun.com/ja/articles/hansha-check)（繁體中文版: https://bengoshun.com/articles/hansha-check）
+- [役員退職金——決議・相場・税務の三つの関門](https://bengoshun.com/ja/articles/yakuin-taishokukin)（繁體中文版: https://bengoshun.com/articles/yakuin-taishokukin）
+- [売掛金の時効5年と債権管理](https://bengoshun.com/ja/articles/urikakekin-jiko)（繁體中文版: https://bengoshun.com/articles/urikakekin-jiko）
+- [「みんなこう申請している」の代償——助成金不正受給の制裁](https://bengoshun.com/ja/articles/joseikin-fusei-jukyu)（繁體中文版: https://bengoshun.com/articles/joseikin-fusei-jukyu）
+- [中小企業の株主総会の基本——「実際は開いていない」議事録のリスクは、爆発する日に来る](https://bengoshun.com/ja/articles/kabunushi-sokai-kihon)（繁體中文版: https://bengoshun.com/articles/kabunushi-sokai-kihon）
+- [役員と従業員の違い——委任と雇用の分界線](https://bengoshun.com/ja/articles/yakuin-jugyoin-chigai)（繁體中文版: https://bengoshun.com/articles/yakuin-jugyoin-chigai）
+- [役員の競業避止——在任中は法定義務、退任後は契約がなければ義務なし](https://bengoshun.com/ja/articles/yakuin-kyogyo-hishi)（繁體中文版: https://bengoshun.com/articles/yakuin-kyogyo-hishi）
+- [売掛金が回収できないとき——催告・支払督促・少額訴訟・強制執行の順序](https://bengoshun.com/ja/articles/saiken-kaishu)（繁體中文版: https://bengoshun.com/articles/saiken-kaishu）
+- [共同創業の前に株主間契約を——決裂したときのための保命条項](https://bengoshun.com/ja/articles/kabunushikan-keiyaku)（繁體中文版: https://bengoshun.com/articles/kabunushikan-keiyaku）
+- [会社と役員の利益相反取引——承認手続と責任](https://bengoshun.com/ja/articles/rieki-sohan-torihiki)（繁體中文版: https://bengoshun.com/articles/rieki-sohan-torihiki）
+- [会社を誰に継がせるか——中小企業の事業承継、3つの道と早期着手の理由](https://bengoshun.com/ja/articles/jigyo-shokei)（繁體中文版: https://bengoshun.com/articles/jigyo-shokei）
+- [少数株主の権利地図——3%・3分の1・過半数で何ができるか](https://bengoshun.com/ja/articles/shosu-kabunushi-kenri)（繁體中文版: https://bengoshun.com/articles/shosu-kabunushi-kenri）
+- [譲渡制限株式と相続——売渡請求条項の設計と逆用リスク](https://bengoshun.com/ja/articles/kabushiki-joto-seigen-sozoku)（繁體中文版: https://bengoshun.com/articles/kabushiki-joto-seigen-sozoku）
+- [フリーランスへの発注の新ルール——フリーランス新法（2024年11月施行）](https://bengoshun.com/ja/articles/freelance-ho)（繁體中文版: https://bengoshun.com/articles/freelance-ho）
+- [会社の定款、最後に見たのはいつですか——中小企業の定款見直しチェックリスト](https://bengoshun.com/ja/articles/teikan-minaoshi)（繁體中文版: https://bengoshun.com/articles/teikan-minaoshi）
+- [経営者保証ガイドライン——社長の個人保証は外せる](https://bengoshun.com/ja/articles/keieisha-hosho-guideline)（繁體中文版: https://bengoshun.com/articles/keieisha-hosho-guideline）
+- [訴訟なしで強制執行——公正証書（執行証書）の活用法](https://bengoshun.com/ja/articles/kosei-shosho)（繁體中文版: https://bengoshun.com/articles/kosei-shosho）
+- [日本企業を買収する前に必須の労務デューデリジェンス（労務DD）——未払残業代という地雷の見つけ方](https://bengoshun.com/ja/articles/roumu-dd)（繁體中文版: https://bengoshun.com/articles/roumu-dd）
+
+## 人事制度・就業規則／人事制度・就業規則
+- [不足1人あたり月5万円——障害者雇用納付金の申告と追徴金10%](https://bengoshun.com/ja/articles/shogaisha-nofukin)（繁體中文版: https://bengoshun.com/articles/shogaisha-nofukin）
+- [社員寮は労基法上の「寄宿舎」か——寄宿舎規則の届出義務、外出の承認制の禁止、技能実習生の4.5平方メートル基準](https://bengoshun.com/ja/articles/kishukusha-kisoku)（繁體中文版: https://bengoshun.com/articles/kishukusha-kisoku）
+- [過半数代表者の選出手続——労基則6条の2の2要件と、協定が一斉に無効化するリスク](https://bengoshun.com/ja/articles/kahansu-daihyosha-senshutsu)（繁體中文版: https://bengoshun.com/articles/kahansu-daihyosha-senshutsu）
+- [女性管理職比率・男女間賃金差異の公表義務が101人以上に拡大――2026年4月1日施行の改正女性活躍推進法](https://bengoshun.com/ja/articles/josei-katsuyaku-kohyo-kakudai)（繁體中文版: https://bengoshun.com/articles/josei-katsuyaku-kohyo-kakudai）
+- [在宅勤務者への出社命令——契約上の勤務場所の解釈が出発点（労契法7条・9条）](https://bengoshun.com/ja/articles/telework-kaiki-meirei)（繁體中文版: https://bengoshun.com/articles/telework-kaiki-meirei）
+- [就業規則の不利益変更——労契法10条の合理性4要素と実務対応](https://bengoshun.com/ja/articles/shugyokisoku-henkei)（繁體中文版: https://bengoshun.com/articles/shugyokisoku-henkei）
+- [「なぜ契約社員には賞与がないのか」と聞かれたら答える義務がある——待遇差の説明義務と2026年10月の新ルール](https://bengoshun.com/ja/articles/taigusa-setsumei-gimu)（繁體中文版: https://bengoshun.com/articles/taigusa-setsumei-gimu）
+- [70歳就業確保措置の設計と実務対応——努力義務5つの選択肢と65歳義務との違い（高年法10条の2）](https://bengoshun.com/ja/articles/konenrei-70-shugyo)（繁體中文版: https://bengoshun.com/articles/konenrei-70-shugyo）
+- [育休復帰当日の内勤への配転は無効・慰謝料20万円——固定残業代と就業規則変更は有効（東京地判令和8年2月18日）](https://bengoshun.com/ja/articles/hanrei-panasonic-ikukyu-haiten)（繁體中文版: https://bengoshun.com/articles/hanrei-panasonic-ikukyu-haiten）
+- [組織再編と労働契約の行方——合併・会社分割・事業譲渡で、従業員はついていくのか](https://bengoshun.com/ja/articles/soshiki-saihen-rodokeiyaku)（繁體中文版: https://bengoshun.com/articles/soshiki-saihen-rodokeiyaku）
+- [障害のある社員への合理的配慮義務——会社に何を求められるか](https://bengoshun.com/ja/articles/shogaisha-goriteki-hairyo)（繁體中文版: https://bengoshun.com/articles/shogaisha-goriteki-hairyo）
+- [定年後再雇用でどこまで賃金を下げられるか——長澤運輸事件](https://bengoshun.com/ja/articles/teinen-saikoyo)（繁體中文版: https://bengoshun.com/articles/teinen-saikoyo）
+- [【最新判例】初めての就業規則で定年制を導入——67歳社員「4か月後に定年」は無効（スコットプランニング事件）](https://bengoshun.com/ja/articles/hanrei-scott-teinen)（繁體中文版: https://bengoshun.com/articles/hanrei-scott-teinen）
+- [転勤命令を拒否された——配転命令の3つの限界](https://bengoshun.com/ja/articles/haiten-kyohi)（繁體中文版: https://bengoshun.com/articles/haiten-kyohi）
+- [人事評価の裁量はどこで違法になるか——3つの類型と会社側が固めること](https://bengoshun.com/ja/articles/jinji-hyoka-fufuku)（繁體中文版: https://bengoshun.com/articles/jinji-hyoka-fufuku）
+- [合併後の労働条件統一——二つの就業規則が併存する状態の整理方法](https://bengoshun.com/ja/articles/gappei-rodo-joken)（繁體中文版: https://bengoshun.com/articles/gappei-rodo-joken）
+- [課長から平社員へ、給料も減額——「降格」の法律](https://bengoshun.com/ja/articles/kokaku-horitsu)（繁體中文版: https://bengoshun.com/articles/kokaku-horitsu）
+- [労使協定の種類一覧——届出が要るもの・要らないもの、1つ漏れればその制度は違法](https://bengoshun.com/ja/articles/roshi-kyotei-ichiran)（繁體中文版: https://bengoshun.com/articles/roshi-kyotei-ichiran）
+- [待遇を下げたい・制度を変えたい——就業規則の不利益変更は、手順を誤ると全部無効](https://bengoshun.com/ja/articles/shugyokisoku-furieki-henko)（繁體中文版: https://bengoshun.com/articles/shugyokisoku-furieki-henko）
+- [「ひげ禁止・茶髪禁止」はどこまで許されるか——身だしなみ規制の限界](https://bengoshun.com/ja/articles/midashinami-kisei)（繁體中文版: https://bengoshun.com/articles/midashinami-kisei）
+- [定年制度の設計——60歳未満禁止・65歳雇用確保義務・70歳努力義務の三層構造](https://bengoshun.com/ja/articles/teinen-sekkei)（繁體中文版: https://bengoshun.com/articles/teinen-sekkei）
+- [人事異動の内示と拒否への対応——内示は相談ではない。ただし強行できない三つの場合](https://bengoshun.com/ja/articles/jinji-ido-naiji)（繁體中文版: https://bengoshun.com/articles/jinji-ido-naiji）
+- [テレワーク規程の作り方——費用負担・労働時間・労災、必ず書くべき3か所](https://bengoshun.com/ja/articles/telework-kitei)（繁體中文版: https://bengoshun.com/articles/telework-kitei）
+- [転勤命令が無効になる三つの典型——発令前に固めるべき事実](https://bengoshun.com/ja/articles/tenkin-kyohi)（繁體中文版: https://bengoshun.com/articles/tenkin-kyohi）
+- [男女賃金格差・男性育休取得率の公表義務](https://bengoshun.com/ja/articles/danjo-chingin-kohyo)（繁體中文版: https://bengoshun.com/articles/danjo-chingin-kohyo）
+- [就業規則と雇用契約書が食い違う——どちらが優先か（労契法7条・12条）](https://bengoshun.com/ja/articles/kisoku-keiyaku-yusen)（繁體中文版: https://bengoshun.com/articles/kisoku-keiyaku-yusen）
+- [「出向」と「転籍」はまったくの別物——同意の要否と戻る権利](https://bengoshun.com/ja/articles/shukko-tenseki)（繁體中文版: https://bengoshun.com/articles/shukko-tenseki）
+- [過半数代表者の正しい選び方——会社が指名した代表の36協定は紙くず（トーコロ事件）](https://bengoshun.com/ja/articles/rodosha-daihyo)（繁體中文版: https://bengoshun.com/articles/rodosha-daihyo）
+- [署名入りの同意書があっても減給で負ける——「同意」はどこまでやれば有効か](https://bengoshun.com/ja/articles/furieki-henko-doi)（繁體中文版: https://bengoshun.com/articles/furieki-henko-doi）
+- [服務規律はどう書けば有効か——髪型服装・兼業・所持品検査、広すぎる規制は無効条項](https://bengoshun.com/ja/articles/fukumu-kiritsu)（繁體中文版: https://bengoshun.com/articles/fukumu-kiritsu）
+- [役職定年制の適法性——制度は有効でも減額には限度がある](https://bengoshun.com/ja/articles/yakushoku-teinen)（繁體中文版: https://bengoshun.com/articles/yakushoku-teinen）
+- [職場での旧姓使用——会社は拒否できるか](https://bengoshun.com/ja/articles/kyusei-shiyo)（繁體中文版: https://bengoshun.com/articles/kyusei-shiyo）
+- [会社を売る・事業を買うとき、従業員はどうなる——事業譲渡・会社分割・合併と労働契約](https://bengoshun.com/ja/articles/jigyo-joto-rodo)（繁體中文版: https://bengoshun.com/articles/jigyo-joto-rodo）
+- [社員が見ていない就業規則では懲戒できない——最高裁判決](https://bengoshun.com/ja/articles/shugyokisoku-shuchi)（繁體中文版: https://bengoshun.com/articles/shugyokisoku-shuchi）
+- [性自認と職場のトイレ——経産省事件最高裁判決](https://bengoshun.com/ja/articles/seijinin-toilet)（繁體中文版: https://bengoshun.com/articles/seijinin-toilet）
+- [従業員10人で就業規則の作成義務——ネットの雛形をそのまま使う危険](https://bengoshun.com/ja/articles/shugyokisoku-sakusei)（繁體中文版: https://bengoshun.com/articles/shugyokisoku-sakusei）
+- [「週休3日制」導入の前に考え抜くべきこと——3つの設計類型と労働時間・賃金・年休の法的整理](https://bengoshun.com/ja/articles/shukyu-mikka)（繁體中文版: https://bengoshun.com/articles/shukyu-mikka）
+- [「この職務だけという約束で入社した」社員を異動させられるか——職種限定合意と配転命令:最高裁令和6年滋賀県社協事件](https://bengoshun.com/ja/articles/gentei-goi-haiten)（繁體中文版: https://bengoshun.com/articles/gentei-goi-haiten）
+- [65歳前の再雇用は拒否できるか——定年後継続雇用のレッドライン：津田電気計器事件と九州惣菜事件](https://bengoshun.com/ja/articles/saikoyo-kyohi)（繁體中文版: https://bengoshun.com/articles/saikoyo-kyohi）
+
+## 外国人の労務管理／外國人勞務
+- [春節に2週間の連続休暇――時季変更権の限界と計画的付与の使い方](https://bengoshun.com/ja/articles/shunsetsu-kyuka)（繁體中文版: https://bengoshun.com/articles/shunsetsu-kyuka）
+- [「失踪が怖いから会社がパスポートを保管」——2025年東京高裁：違法](https://bengoshun.com/ja/articles/passport-hokan)（繁體中文版: https://bengoshun.com/articles/passport-hokan）
+- [「有休って何ですか」——外国人従業員への年休制度の正しい説明方法](https://bengoshun.com/ja/articles/gaikokujin-yukyu-setsumei)（繁體中文版: https://bengoshun.com/articles/gaikokujin-yukyu-setsumei）
+- [外国人従業員のメンタルヘルス——異文化ストレスは安全配慮義務の対象です](https://bengoshun.com/ja/articles/gaikokujin-mental)（繁體中文版: https://bengoshun.com/articles/gaikokujin-mental）
+- [外国人従業員への社宅提供——「無料の寮」は税と社会保険では「給与」です](https://bengoshun.com/ja/articles/shataku-kazei)（繁體中文版: https://bengoshun.com/articles/shataku-kazei）
+- [留学生アルバイトの雇用——「週28時間」は絶対のレッドライン](https://bengoshun.com/ja/articles/ryugakusei-28jikan)（繁體中文版: https://bengoshun.com/articles/ryugakusei-28jikan）
+- [特定技能の支援計画——義務的支援10項目は一つも欠かせません](https://bengoshun.com/ja/articles/shien-keikaku-10komoku)（繁體中文版: https://bengoshun.com/articles/shien-keikaku-10komoku）
+- [外国人従業員の帰国時に会社が説明すべき年金の「脱退一時金」——と、やってはいけない3つ](https://bengoshun.com/ja/articles/dattai-ichijikin)（繁體中文版: https://bengoshun.com/articles/dattai-ichijikin）
+- [外国人従業員が逮捕された——「連絡が取れない」は無断欠勤とは限りません](https://bengoshun.com/ja/articles/gaikokujin-taiho)（繁體中文版: https://bengoshun.com/articles/gaikokujin-taiho）
+- [安全教育を「やった」のに伝わっていない——言語の壁こそ労災の源です](https://bengoshun.com/ja/articles/anzen-kyoiku-gengo)（繁體中文版: https://bengoshun.com/articles/anzen-kyoiku-gengo）
+- [外国人を雇う会社が一度は読むべき「外国人雇用管理指針」と雇用状況届出義務](https://bengoshun.com/ja/articles/gaikokujin-koyokanri-shishin)（繁體中文版: https://bengoshun.com/articles/gaikokujin-koyokanri-shishin）
+- [「まず観光ビザで来て数日試しに働いてもらおう」——その一言が犯罪です](https://bengoshun.com/ja/articles/tanki-taizai-shuro)（繁體中文版: https://bengoshun.com/articles/tanki-taizai-shuro）
+- [「外国人だから」は通用しない——日本の労働法は外国人従業員にも全部適用](https://bengoshun.com/ja/articles/gaikokujin-rodoho)（繁體中文版: https://bengoshun.com/articles/gaikokujin-rodoho）
+- [「うちの雇用じゃない」は防火壁になりません——業務委託・派遣の不法就労リスク](https://bengoshun.com/ja/articles/itaku-haken-fuho-shuro)（繁體中文版: https://bengoshun.com/articles/itaku-haken-fuho-shuro）
+- [従業員が理解できる言語で労働条件を説明する——外国人雇用時の明示義務と母語テンプレート](https://bengoshun.com/ja/articles/rodo-joken-meiji)（繁體中文版: https://bengoshun.com/articles/rodo-joken-meiji）
+- [ワーキングホリデーの台湾人を雇うとき——時間無制限、ただし地雷が3つ](https://bengoshun.com/ja/articles/working-holiday-koyo)（繁體中文版: https://bengoshun.com/articles/working-holiday-koyo）
+- [「不法滞在とは知らなかった」は言い訳にならない——不法就労助長罪と雇用前の確認義務](https://bengoshun.com/ja/articles/fuho-shuro-jocho)（繁體中文版: https://bengoshun.com/articles/fuho-shuro-jocho）
+- [「日本人と同等以上の報酬」要件](https://bengoshun.com/ja/articles/doto-hoshu-yoken)（繁體中文版: https://bengoshun.com/articles/doto-hoshu-yoken）
+- [外国人従業員が労災に遭ったら——保険は全面適用、ただし外国人特有の論点があります](https://bengoshun.com/ja/articles/gaikokujin-rosai)（繁體中文版: https://bengoshun.com/articles/gaikokujin-rosai）
+- [礼拝時間・ラマダン・ハラール——職場の宗教配慮の実務](https://bengoshun.com/ja/articles/shukyo-hairyo)（繁體中文版: https://bengoshun.com/articles/shukyo-hairyo）
+- [外国人雇用で使える助成金——外国人特化型と汎用型の整理](https://bengoshun.com/ja/articles/gaikokujin-joseikin)（繁體中文版: https://bengoshun.com/articles/gaikokujin-joseikin）
+- [留学生インターンの受入れ——有償インターン3つの建付けと週28時間の赤い線](https://bengoshun.com/ja/articles/ryugakusei-intern)（繁體中文版: https://bengoshun.com/articles/ryugakusei-intern）
+- [外国人従業員の日本語教育費用——会社負担の課税関係と「学び終えたら転職」対策](https://bengoshun.com/ja/articles/nihongo-kyoiku-hiyo)（繁體中文版: https://bengoshun.com/articles/nihongo-kyoiku-hiyo）
+- [入管の実地調査への対応](https://bengoshun.com/ja/articles/nyukan-jitchi-chosa)（繁體中文版: https://bengoshun.com/articles/nyukan-jitchi-chosa）
+- [外国人従業員の妊娠——産休・育休の権利、雇止めの禁区、在留資格への影響](https://bengoshun.com/ja/articles/gaikokujin-sankyu-ikukyu)（繁體中文版: https://bengoshun.com/articles/gaikokujin-sankyu-ikukyu）
+- [留学生を採用したら、4月入社までに何をするか——在留資格変更のタイムライン](https://bengoshun.com/ja/articles/ryugakusei-shinsotsu-saiyo)（繁體中文版: https://bengoshun.com/articles/ryugakusei-shinsotsu-saiyo）
+- [アルバイトの留学生、資格外活動許可を確認しましたか——在留カードの許可欄が鍵](https://bengoshun.com/ja/articles/shikakugai-katsudo-kakunin)（繁體中文版: https://bengoshun.com/articles/shikakugai-katsudo-kakunin）
+- [「日本語が下手だから給料が安い」は合法か——言語能力と待遇差の境界線](https://bengoshun.com/ja/articles/nihongo-taigusa)（繁體中文版: https://bengoshun.com/articles/nihongo-taigusa）
+- [外国人従業員の懲戒処分——規則が理解できる言語で伝わっていなければ処分は立ちません](https://bengoshun.com/ja/articles/gaikokujin-chokai)（繁體中文版: https://bengoshun.com/articles/gaikokujin-chokai）
+- [従業員が台湾に帰国する——最終給与・退職金の支払と送金、順序を誤ると厄介です](https://bengoshun.com/ja/articles/kikoku-saishu-kyuyo)（繁體中文版: https://bengoshun.com/articles/kikoku-saishu-kyuyo）
+- [永住者・定住者は「何でもできる」人材——ただし雇用手続はゼロではありません](https://bengoshun.com/ja/articles/eijusha-teijusha-shuro)（繁體中文版: https://bengoshun.com/articles/eijusha-teijusha-shuro）
+- [外国人を雇う前に在留カードで見るべき3点——不法就労助長罪の恐怖](https://bengoshun.com/ja/articles/zairyu-card)（繁體中文版: https://bengoshun.com/articles/zairyu-card）
+- [「日本人の配偶者等」の従業員を雇う——離婚の瞬間、在留資格のカウントダウンが始まります](https://bengoshun.com/ja/articles/nihonjin-haigusha-koyo)（繁體中文版: https://bengoshun.com/articles/nihonjin-haigusha-koyo）
+- [外国人を雇ってハローワークに届け出ましたか——外国人雇用状況届出は義務・罰金あり](https://bengoshun.com/ja/articles/gaikokujin-koyo-jokyo-todokede)（繁體中文版: https://bengoshun.com/articles/gaikokujin-koyo-jokyo-todokede）
+- [特定技能の登録支援機関の選び方——委託費の相場とダメな機関の見分け方](https://bengoshun.com/ja/articles/toroku-shien-kikan)（繁體中文版: https://bengoshun.com/articles/toroku-shien-kikan）
+- [海外在住者の国外リモート雇用](https://bengoshun.com/ja/articles/kokugai-remote-koyo)（繁體中文版: https://bengoshun.com/articles/kokugai-remote-koyo）
+- [外国人材の紹介手数料の相場と違法ブローカーの見分け方](https://bengoshun.com/ja/articles/shokai-tesuryo)（繁體中文版: https://bengoshun.com/articles/shokai-tesuryo）
+
 ## 社会保険・給付／社會保險・給付
 - [健康保険の資格確認書――会社が経由する交付・訂正・再交付・返納](https://bengoshun.com/ja/articles/shikaku-kakunin-sho)（繁體中文版: https://bengoshun.com/articles/shikaku-kakunin-sho）
 - [子が2歳になるまでの時短勤務に、支払われた賃金の最大10%を支給——育児時短就業給付金](https://bengoshun.com/ja/articles/ikuji-jitan-kyufu)（繁體中文版: https://bengoshun.com/articles/ikuji-jitan-kyufu）
@@ -165,29 +307,6 @@
 - [高校生アルバイトを雇いたい——18歳未満の雇用ルールと禁止事項](https://bengoshun.com/ja/articles/nenshosha-koyo)（繁體中文版: https://bengoshun.com/articles/nenshosha-koyo）
 - [定年後再雇用の嘱託にも「無期転換」は起きるか——有期特措法の第二種計画認定:申請していない会社の盲点](https://bengoshun.com/ja/articles/muki-tenkan-tokurei)（繁體中文版: https://bengoshun.com/articles/muki-tenkan-tokurei）
 - [「偽装請負」のレッドラインはどこか——業務委託先への現場指揮命令のリスクと労働契約申込みみなし制度](https://bengoshun.com/ja/articles/giso-ukeoi)（繁體中文版: https://bengoshun.com/articles/giso-ukeoi）
-
-## 情報・個人情報・知財／資訊・個資・智財
-- [従業員から人事評価の資料を出せと言われたとき——開示請求を断れる範囲](https://bengoshun.com/ja/articles/kaiji-seikyu-jinji)（繁體中文版: https://bengoshun.com/articles/kaiji-seikyu-jinji）
-- [従業員が作ったものの著作権は会社のものか——著作権法15条の職務著作](https://bengoshun.com/ja/articles/shokumu-chosakuken)（繁體中文版: https://bengoshun.com/articles/shokumu-chosakuken）
-- [中国本社への従業員データ送信に「本人同意」は必要か——個情法28条の越境移転規制と実務対応](https://bengoshun.com/ja/articles/kojinjoho-kaigai-iten)（繁體中文版: https://bengoshun.com/articles/kojinjoho-kaigai-iten）
-- [令和8年個人情報保護法改正——2027年1月施行の刑事罰強化と両罰リスク](https://bengoshun.com/ja/articles/kojinjoho-r8-keibatsu)（繁體中文版: https://bengoshun.com/articles/kojinjoho-r8-keibatsu）
-- [従業員が顧客名簿を持ち出した——内部者による情報持ち出しへの対策](https://bengoshun.com/ja/articles/jugyoin-data-mochidashi)（繁體中文版: https://bengoshun.com/articles/jugyoin-data-mochidashi）
-- [従業員が開発した技術・書いたプログラムは誰のものか——職務発明と職務著作](https://bengoshun.com/ja/articles/shokumu-hatsumei)（繁體中文版: https://bengoshun.com/articles/shokumu-hatsumei）
-- [個人データ漏えいの損害賠償——判例と相場](https://bengoshun.com/ja/articles/kojinjoho-roei-baisho)（繁體中文版: https://bengoshun.com/articles/kojinjoho-roei-baisho）
-- [個人データ漏えい時の初動対応——報告・通知義務](https://bengoshun.com/ja/articles/kojinjoho-roei-shodo)（繁體中文版: https://bengoshun.com/articles/kojinjoho-roei-shodo）
-- [発信者情報開示請求——2022年10月からの新制度と時間との勝負](https://bengoshun.com/ja/articles/hasshinsha-joho-kaiji)（繁體中文版: https://bengoshun.com/articles/hasshinsha-joho-kaiji）
-- [NDA（秘密保持契約）の実務——「結んだのに使えない」を防ぐ](https://bengoshun.com/ja/articles/nda-jitsumu)（繁體中文版: https://bengoshun.com/articles/nda-jitsumu）
-- [顧客名簿を持って転職された——「営業秘密」として守れる条件](https://bengoshun.com/ja/articles/eigyo-himitsu)（繁體中文版: https://bengoshun.com/articles/eigyo-himitsu）
-- [個人情報保護法の中小企業実務——「うちは小さいから」は通用しない](https://bengoshun.com/ja/articles/kojinjoho-chusho-jitsumu)（繁體中文版: https://bengoshun.com/articles/kojinjoho-chusho-jitsumu）
-- [従業員のSNS炎上・情報漏えい対策——私的アカウントはどこまで規制できるか、規程の書き方](https://bengoshun.com/ja/articles/sns-joho-kitei)（繁體中文版: https://bengoshun.com/articles/sns-joho-kitei）
-- [生成AIの業務利用ルール——入力と出力の二つのリスク](https://bengoshun.com/ja/articles/seisei-ai-gyomu-riyo)（繁體中文版: https://bengoshun.com/articles/seisei-ai-gyomu-riyo）
-- [秘密保持誓約書の正しい取り方——入社時・在職中・退職時の三段構え](https://bengoshun.com/ja/articles/himitsu-hoji-seiyakusho)（繁體中文版: https://bengoshun.com/articles/himitsu-hoji-seiyakusho）
-- [職場の監視カメラはどこまで許されるか——更衣室は不可、休憩室も厳しく審査される](https://bengoshun.com/ja/articles/shokuba-kanshi-camera)（繁體中文版: https://bengoshun.com/articles/shokuba-kanshi-camera）
-- [企業SNSと著作権——画像・フォントの落とし穴](https://bengoshun.com/ja/articles/kaisha-sns-chosakuken)（繁體中文版: https://bengoshun.com/articles/kaisha-sns-chosakuken）
-- [社名・店名・ブランドの守り方——商号登記と商標登録は別物です](https://bengoshun.com/ja/articles/shogo-shohyo-hogo)（繁體中文版: https://bengoshun.com/articles/shogo-shohyo-hogo）
-- [Googleマップの悪質口コミ——削除請求の手順と禁じ手](https://bengoshun.com/ja/articles/google-kuchikomi-sakujo)（繁體中文版: https://bengoshun.com/articles/google-kuchikomi-sakujo）
-- [病歴・健康情報のプライバシー——無断HIV検査・解雇の裁判例](https://bengoshun.com/ja/articles/byoreki-privacy)（繁體中文版: https://bengoshun.com/articles/byoreki-privacy）
-- [従業員の会社メールを見てもいいのか——社内調査におけるモニタリングの限界](https://bengoshun.com/ja/articles/monitoring-chosa)（繁體中文版: https://bengoshun.com/articles/monitoring-chosa）
 
 ## 不動産／不動產
 - [相続した使い道のない土地——国に引き取ってもらう制度と負担金](https://bengoshun.com/ja/articles/sozoku-tochi-kokko)（繁體中文版: https://bengoshun.com/articles/sozoku-tochi-kokko）
@@ -407,46 +526,6 @@
 - [36協定がなければ残業は1分でも違法——日本の残業制度の大前提](https://bengoshun.com/ja/articles/saburoku-kyotei)（繁體中文版: https://bengoshun.com/articles/saburoku-kyotei）
 - [社員が「残業は拒否します」と言ったら——残業命令の法的根拠と拒否者処分の限界：日立製作所武蔵工場事件](https://bengoshun.com/ja/articles/zangyo-meirei-kyohi)（繁體中文版: https://bengoshun.com/articles/zangyo-meirei-kyohi）
 
-## 人事制度・就業規則／人事制度・就業規則
-- [社員寮は労基法上の「寄宿舎」か——寄宿舎規則の届出義務、外出の承認制の禁止、技能実習生の4.5平方メートル基準](https://bengoshun.com/ja/articles/kishukusha-kisoku)（繁體中文版: https://bengoshun.com/articles/kishukusha-kisoku）
-- [過半数代表者の選出手続——労基則6条の2の2要件と、協定が一斉に無効化するリスク](https://bengoshun.com/ja/articles/kahansu-daihyosha-senshutsu)（繁體中文版: https://bengoshun.com/articles/kahansu-daihyosha-senshutsu）
-- [女性管理職比率・男女間賃金差異の公表義務が101人以上に拡大――2026年4月1日施行の改正女性活躍推進法](https://bengoshun.com/ja/articles/josei-katsuyaku-kohyo-kakudai)（繁體中文版: https://bengoshun.com/articles/josei-katsuyaku-kohyo-kakudai）
-- [在宅勤務者への出社命令——契約上の勤務場所の解釈が出発点（労契法7条・9条）](https://bengoshun.com/ja/articles/telework-kaiki-meirei)（繁體中文版: https://bengoshun.com/articles/telework-kaiki-meirei）
-- [就業規則の不利益変更——労契法10条の合理性4要素と実務対応](https://bengoshun.com/ja/articles/shugyokisoku-henkei)（繁體中文版: https://bengoshun.com/articles/shugyokisoku-henkei）
-- [「なぜ契約社員には賞与がないのか」と聞かれたら答える義務がある——待遇差の説明義務と2026年10月の新ルール](https://bengoshun.com/ja/articles/taigusa-setsumei-gimu)（繁體中文版: https://bengoshun.com/articles/taigusa-setsumei-gimu）
-- [70歳就業確保措置の設計と実務対応——努力義務5つの選択肢と65歳義務との違い（高年法10条の2）](https://bengoshun.com/ja/articles/konenrei-70-shugyo)（繁體中文版: https://bengoshun.com/articles/konenrei-70-shugyo）
-- [育休復帰当日の内勤への配転は無効・慰謝料20万円——固定残業代と就業規則変更は有効（東京地判令和8年2月18日）](https://bengoshun.com/ja/articles/hanrei-panasonic-ikukyu-haiten)（繁體中文版: https://bengoshun.com/articles/hanrei-panasonic-ikukyu-haiten）
-- [組織再編と労働契約の行方——合併・会社分割・事業譲渡で、従業員はついていくのか](https://bengoshun.com/ja/articles/soshiki-saihen-rodokeiyaku)（繁體中文版: https://bengoshun.com/articles/soshiki-saihen-rodokeiyaku）
-- [障害のある社員への合理的配慮義務——会社に何を求められるか](https://bengoshun.com/ja/articles/shogaisha-goriteki-hairyo)（繁體中文版: https://bengoshun.com/articles/shogaisha-goriteki-hairyo）
-- [定年後再雇用でどこまで賃金を下げられるか——長澤運輸事件](https://bengoshun.com/ja/articles/teinen-saikoyo)（繁體中文版: https://bengoshun.com/articles/teinen-saikoyo）
-- [【最新判例】初めての就業規則で定年制を導入——67歳社員「4か月後に定年」は無効（スコットプランニング事件）](https://bengoshun.com/ja/articles/hanrei-scott-teinen)（繁體中文版: https://bengoshun.com/articles/hanrei-scott-teinen）
-- [転勤命令を拒否された——配転命令の3つの限界](https://bengoshun.com/ja/articles/haiten-kyohi)（繁體中文版: https://bengoshun.com/articles/haiten-kyohi）
-- [人事評価の裁量はどこで違法になるか——3つの類型と会社側が固めること](https://bengoshun.com/ja/articles/jinji-hyoka-fufuku)（繁體中文版: https://bengoshun.com/articles/jinji-hyoka-fufuku）
-- [合併後の労働条件統一——二つの就業規則が併存する状態の整理方法](https://bengoshun.com/ja/articles/gappei-rodo-joken)（繁體中文版: https://bengoshun.com/articles/gappei-rodo-joken）
-- [課長から平社員へ、給料も減額——「降格」の法律](https://bengoshun.com/ja/articles/kokaku-horitsu)（繁體中文版: https://bengoshun.com/articles/kokaku-horitsu）
-- [労使協定の種類一覧——届出が要るもの・要らないもの、1つ漏れればその制度は違法](https://bengoshun.com/ja/articles/roshi-kyotei-ichiran)（繁體中文版: https://bengoshun.com/articles/roshi-kyotei-ichiran）
-- [待遇を下げたい・制度を変えたい——就業規則の不利益変更は、手順を誤ると全部無効](https://bengoshun.com/ja/articles/shugyokisoku-furieki-henko)（繁體中文版: https://bengoshun.com/articles/shugyokisoku-furieki-henko）
-- [「ひげ禁止・茶髪禁止」はどこまで許されるか——身だしなみ規制の限界](https://bengoshun.com/ja/articles/midashinami-kisei)（繁體中文版: https://bengoshun.com/articles/midashinami-kisei）
-- [定年制度の設計——60歳未満禁止・65歳雇用確保義務・70歳努力義務の三層構造](https://bengoshun.com/ja/articles/teinen-sekkei)（繁體中文版: https://bengoshun.com/articles/teinen-sekkei）
-- [人事異動の内示と拒否への対応——内示は相談ではない。ただし強行できない三つの場合](https://bengoshun.com/ja/articles/jinji-ido-naiji)（繁體中文版: https://bengoshun.com/articles/jinji-ido-naiji）
-- [テレワーク規程の作り方——費用負担・労働時間・労災、必ず書くべき3か所](https://bengoshun.com/ja/articles/telework-kitei)（繁體中文版: https://bengoshun.com/articles/telework-kitei）
-- [転勤命令が無効になる三つの典型——発令前に固めるべき事実](https://bengoshun.com/ja/articles/tenkin-kyohi)（繁體中文版: https://bengoshun.com/articles/tenkin-kyohi）
-- [男女賃金格差・男性育休取得率の公表義務](https://bengoshun.com/ja/articles/danjo-chingin-kohyo)（繁體中文版: https://bengoshun.com/articles/danjo-chingin-kohyo）
-- [就業規則と雇用契約書が食い違う——どちらが優先か（労契法7条・12条）](https://bengoshun.com/ja/articles/kisoku-keiyaku-yusen)（繁體中文版: https://bengoshun.com/articles/kisoku-keiyaku-yusen）
-- [「出向」と「転籍」はまったくの別物——同意の要否と戻る権利](https://bengoshun.com/ja/articles/shukko-tenseki)（繁體中文版: https://bengoshun.com/articles/shukko-tenseki）
-- [過半数代表者の正しい選び方——会社が指名した代表の36協定は紙くず（トーコロ事件）](https://bengoshun.com/ja/articles/rodosha-daihyo)（繁體中文版: https://bengoshun.com/articles/rodosha-daihyo）
-- [署名入りの同意書があっても減給で負ける——「同意」はどこまでやれば有効か](https://bengoshun.com/ja/articles/furieki-henko-doi)（繁體中文版: https://bengoshun.com/articles/furieki-henko-doi）
-- [服務規律はどう書けば有効か——髪型服装・兼業・所持品検査、広すぎる規制は無効条項](https://bengoshun.com/ja/articles/fukumu-kiritsu)（繁體中文版: https://bengoshun.com/articles/fukumu-kiritsu）
-- [役職定年制の適法性——制度は有効でも減額には限度がある](https://bengoshun.com/ja/articles/yakushoku-teinen)（繁體中文版: https://bengoshun.com/articles/yakushoku-teinen）
-- [職場での旧姓使用——会社は拒否できるか](https://bengoshun.com/ja/articles/kyusei-shiyo)（繁體中文版: https://bengoshun.com/articles/kyusei-shiyo）
-- [会社を売る・事業を買うとき、従業員はどうなる——事業譲渡・会社分割・合併と労働契約](https://bengoshun.com/ja/articles/jigyo-joto-rodo)（繁體中文版: https://bengoshun.com/articles/jigyo-joto-rodo）
-- [社員が見ていない就業規則では懲戒できない——最高裁判決](https://bengoshun.com/ja/articles/shugyokisoku-shuchi)（繁體中文版: https://bengoshun.com/articles/shugyokisoku-shuchi）
-- [性自認と職場のトイレ——経産省事件最高裁判決](https://bengoshun.com/ja/articles/seijinin-toilet)（繁體中文版: https://bengoshun.com/articles/seijinin-toilet）
-- [従業員10人で就業規則の作成義務——ネットの雛形をそのまま使う危険](https://bengoshun.com/ja/articles/shugyokisoku-sakusei)（繁體中文版: https://bengoshun.com/articles/shugyokisoku-sakusei）
-- [「週休3日制」導入の前に考え抜くべきこと——3つの設計類型と労働時間・賃金・年休の法的整理](https://bengoshun.com/ja/articles/shukyu-mikka)（繁體中文版: https://bengoshun.com/articles/shukyu-mikka）
-- [「この職務だけという約束で入社した」社員を異動させられるか——職種限定合意と配転命令:最高裁令和6年滋賀県社協事件](https://bengoshun.com/ja/articles/gentei-goi-haiten)（繁體中文版: https://bengoshun.com/articles/gentei-goi-haiten）
-- [65歳前の再雇用は拒否できるか——定年後継続雇用のレッドライン：津田電気計器事件と九州惣菜事件](https://bengoshun.com/ja/articles/saikoyo-kyohi)（繁體中文版: https://bengoshun.com/articles/saikoyo-kyohi）
-
 ## 問題社員・懲戒／問題員工・懲戒
 - [懲戒としての減給の法定上限——労基法91条の2つの数字、計算方法と実務上の設計](https://bengoshun.com/ja/articles/genkyu-seigen-91)（繁體中文版: https://bengoshun.com/articles/genkyu-seigen-91）
 - [懲戒処分を取引先・メディアに公表してよいか——対外公表の法的な境界線](https://bengoshun.com/ja/articles/chokai-shagai-kohyo)（繁體中文版: https://bengoshun.com/articles/chokai-shagai-kohyo）
@@ -528,81 +607,6 @@
 - [産前6週・産後8週——産前産後休業の完全ルールとお金の流れ](https://bengoshun.com/ja/articles/sanzen-sango-kyugyo)（繁體中文版: https://bengoshun.com/articles/sanzen-sango-kyugyo）
 - [生理日で働けない——生理休暇（労基法68条）の請求方法と誤解](https://bengoshun.com/ja/articles/seiri-kyuka)（繁體中文版: https://bengoshun.com/articles/seiri-kyuka）
 - [社員が裁判員に選ばれたら、会社は辞退させられるか——労基法7条の公民権行使と裁判員休暇の設計](https://bengoshun.com/ja/articles/saibanin-kyuka)（繁體中文版: https://bengoshun.com/articles/saibanin-kyuka）
-
-## 会社経営・契約／公司經營・契約
-- [12月1日施行・改正公益通報者保護法——通報後1年以内の解雇・懲戒は報復と推定、退職合意書の「通報しない」条項は無効に](https://bengoshun.com/ja/articles/koueki-tsuho-kaisei-shiko)（繁體中文版: https://bengoshun.com/articles/koueki-tsuho-kaisei-shiko）
-- [資本金はいくらにすべきか——1円でも設立できるが、すべきではない](https://bengoshun.com/ja/articles/shihonkin-ikura)（繁體中文版: https://bengoshun.com/articles/shihonkin-ikura）
-- [ハンコを押す前の5分チェック——中小企業の契約書レビューの基本](https://bengoshun.com/ja/articles/keiyakusho-check)（繁體中文版: https://bengoshun.com/articles/keiyakusho-check）
-- [役員の解任と損害賠償——会社法339条の「正当な理由」](https://bengoshun.com/ja/articles/yakuin-kainin)（繁體中文版: https://bengoshun.com/articles/yakuin-kainin）
-- [「取締役」の肩書を付ければ残業代は不要か——名ばかり取締役の労働者性](https://bengoshun.com/ja/articles/nabakari-torishimariyaku)（繁體中文版: https://bengoshun.com/articles/nabakari-torishimariyaku）
-- [中小受託取引適正化法（旧下請法）——2026年1月施行の要点](https://bengoshun.com/ja/articles/shitauke-torihiki-tekiseika)（繁體中文版: https://bengoshun.com/articles/shitauke-torihiki-tekiseika）
-- [社長の急死——会社に起きることと直ちにすべきこと](https://bengoshun.com/ja/articles/shacho-kyushi)（繁體中文版: https://bengoshun.com/articles/shacho-kyushi）
-- [社内の通報窓口と公益通報者保護法——2025年改正で「通報者捜し」が禁止に](https://bengoshun.com/ja/articles/naibu-tsuho)（繁體中文版: https://bengoshun.com/articles/naibu-tsuho）
-- [執行役員制度——会社法上の役員ではない。雇用型・委任型の区別と「解任」の落とし穴](https://bengoshun.com/ja/articles/shikko-yakuin)（繁體中文版: https://bengoshun.com/articles/shikko-yakuin）
-- [取締役の善管注意義務と経営判断原則——失敗した投資は賠償ものか](https://bengoshun.com/ja/articles/zenkan-chui-gimu)（繁體中文版: https://bengoshun.com/articles/zenkan-chui-gimu）
-- [株式会社か合同会社か——日本で起業するときの会社形態の選び方](https://bengoshun.com/ja/articles/kk-vs-gk)（繁體中文版: https://bengoshun.com/articles/kk-vs-gk）
-- [取引先が倒産したら——債権回収の最後の機会と禁じ手](https://bengoshun.com/ja/articles/torihikisaki-tosan)（繁體中文版: https://bengoshun.com/articles/torihikisaki-tosan）
-- [相手が財産を隠しそうだ——訴訟の前に「仮差押え」で凍結する（民事保全）](https://bengoshun.com/ja/articles/minji-hozen)（繁體中文版: https://bengoshun.com/articles/minji-hozen）
-- [通販サイトの特定商取引法表記——漏れ・虚偽のリスク](https://bengoshun.com/ja/articles/tokushoho-hyoki)（繁體中文版: https://bengoshun.com/articles/tokushoho-hyoki）
-- [取締役会非設置会社の運営——取締役1人でも会社はできる。ただしルールが設置会社と違う](https://bengoshun.com/ja/articles/torishimariyakukai-hisecchi)（繁體中文版: https://bengoshun.com/articles/torishimariyakukai-hisecchi）
-- [会社設立の流れ——定款認証から登記まで](https://bengoshun.com/ja/articles/kaisha-setsuritsu-nagare)（繁體中文版: https://bengoshun.com/articles/kaisha-setsuritsu-nagare）
-- [景品表示法の実務——優良誤認・有利誤認・ステマ規制](https://bengoshun.com/ja/articles/keihin-hyojiho)（繁體中文版: https://bengoshun.com/articles/keihin-hyojiho）
-- [反社チェックと暴排条項——「知らなかった」で済むとは限りません](https://bengoshun.com/ja/articles/hansha-check)（繁體中文版: https://bengoshun.com/articles/hansha-check）
-- [役員退職金——決議・相場・税務の三つの関門](https://bengoshun.com/ja/articles/yakuin-taishokukin)（繁體中文版: https://bengoshun.com/articles/yakuin-taishokukin）
-- [売掛金の時効5年と債権管理](https://bengoshun.com/ja/articles/urikakekin-jiko)（繁體中文版: https://bengoshun.com/articles/urikakekin-jiko）
-- [「みんなこう申請している」の代償——助成金不正受給の制裁](https://bengoshun.com/ja/articles/joseikin-fusei-jukyu)（繁體中文版: https://bengoshun.com/articles/joseikin-fusei-jukyu）
-- [中小企業の株主総会の基本——「実際は開いていない」議事録のリスクは、爆発する日に来る](https://bengoshun.com/ja/articles/kabunushi-sokai-kihon)（繁體中文版: https://bengoshun.com/articles/kabunushi-sokai-kihon）
-- [役員と従業員の違い——委任と雇用の分界線](https://bengoshun.com/ja/articles/yakuin-jugyoin-chigai)（繁體中文版: https://bengoshun.com/articles/yakuin-jugyoin-chigai）
-- [役員の競業避止——在任中は法定義務、退任後は契約がなければ義務なし](https://bengoshun.com/ja/articles/yakuin-kyogyo-hishi)（繁體中文版: https://bengoshun.com/articles/yakuin-kyogyo-hishi）
-- [売掛金が回収できないとき——催告・支払督促・少額訴訟・強制執行の順序](https://bengoshun.com/ja/articles/saiken-kaishu)（繁體中文版: https://bengoshun.com/articles/saiken-kaishu）
-- [共同創業の前に株主間契約を——決裂したときのための保命条項](https://bengoshun.com/ja/articles/kabunushikan-keiyaku)（繁體中文版: https://bengoshun.com/articles/kabunushikan-keiyaku）
-- [会社と役員の利益相反取引——承認手続と責任](https://bengoshun.com/ja/articles/rieki-sohan-torihiki)（繁體中文版: https://bengoshun.com/articles/rieki-sohan-torihiki）
-- [会社を誰に継がせるか——中小企業の事業承継、3つの道と早期着手の理由](https://bengoshun.com/ja/articles/jigyo-shokei)（繁體中文版: https://bengoshun.com/articles/jigyo-shokei）
-- [少数株主の権利地図——3%・3分の1・過半数で何ができるか](https://bengoshun.com/ja/articles/shosu-kabunushi-kenri)（繁體中文版: https://bengoshun.com/articles/shosu-kabunushi-kenri）
-- [譲渡制限株式と相続——売渡請求条項の設計と逆用リスク](https://bengoshun.com/ja/articles/kabushiki-joto-seigen-sozoku)（繁體中文版: https://bengoshun.com/articles/kabushiki-joto-seigen-sozoku）
-- [フリーランスへの発注の新ルール——フリーランス新法（2024年11月施行）](https://bengoshun.com/ja/articles/freelance-ho)（繁體中文版: https://bengoshun.com/articles/freelance-ho）
-- [会社の定款、最後に見たのはいつですか——中小企業の定款見直しチェックリスト](https://bengoshun.com/ja/articles/teikan-minaoshi)（繁體中文版: https://bengoshun.com/articles/teikan-minaoshi）
-- [経営者保証ガイドライン——社長の個人保証は外せる](https://bengoshun.com/ja/articles/keieisha-hosho-guideline)（繁體中文版: https://bengoshun.com/articles/keieisha-hosho-guideline）
-- [訴訟なしで強制執行——公正証書（執行証書）の活用法](https://bengoshun.com/ja/articles/kosei-shosho)（繁體中文版: https://bengoshun.com/articles/kosei-shosho）
-- [日本企業を買収する前に必須の労務デューデリジェンス（労務DD）——未払残業代という地雷の見つけ方](https://bengoshun.com/ja/articles/roumu-dd)（繁體中文版: https://bengoshun.com/articles/roumu-dd）
-
-## 外国人の労務管理／外國人勞務
-- [「失踪が怖いから会社がパスポートを保管」——2025年東京高裁：違法](https://bengoshun.com/ja/articles/passport-hokan)（繁體中文版: https://bengoshun.com/articles/passport-hokan）
-- [「有休って何ですか」——外国人従業員への年休制度の正しい説明方法](https://bengoshun.com/ja/articles/gaikokujin-yukyu-setsumei)（繁體中文版: https://bengoshun.com/articles/gaikokujin-yukyu-setsumei）
-- [外国人従業員のメンタルヘルス——異文化ストレスは安全配慮義務の対象です](https://bengoshun.com/ja/articles/gaikokujin-mental)（繁體中文版: https://bengoshun.com/articles/gaikokujin-mental）
-- [外国人従業員への社宅提供——「無料の寮」は税と社会保険では「給与」です](https://bengoshun.com/ja/articles/shataku-kazei)（繁體中文版: https://bengoshun.com/articles/shataku-kazei）
-- [留学生アルバイトの雇用——「週28時間」は絶対のレッドライン](https://bengoshun.com/ja/articles/ryugakusei-28jikan)（繁體中文版: https://bengoshun.com/articles/ryugakusei-28jikan）
-- [特定技能の支援計画——義務的支援10項目は一つも欠かせません](https://bengoshun.com/ja/articles/shien-keikaku-10komoku)（繁體中文版: https://bengoshun.com/articles/shien-keikaku-10komoku）
-- [外国人従業員の帰国時に会社が説明すべき年金の「脱退一時金」——と、やってはいけない3つ](https://bengoshun.com/ja/articles/dattai-ichijikin)（繁體中文版: https://bengoshun.com/articles/dattai-ichijikin）
-- [外国人従業員が逮捕された——「連絡が取れない」は無断欠勤とは限りません](https://bengoshun.com/ja/articles/gaikokujin-taiho)（繁體中文版: https://bengoshun.com/articles/gaikokujin-taiho）
-- [安全教育を「やった」のに伝わっていない——言語の壁こそ労災の源です](https://bengoshun.com/ja/articles/anzen-kyoiku-gengo)（繁體中文版: https://bengoshun.com/articles/anzen-kyoiku-gengo）
-- [外国人を雇う会社が一度は読むべき「外国人雇用管理指針」と雇用状況届出義務](https://bengoshun.com/ja/articles/gaikokujin-koyokanri-shishin)（繁體中文版: https://bengoshun.com/articles/gaikokujin-koyokanri-shishin）
-- [「まず観光ビザで来て数日試しに働いてもらおう」——その一言が犯罪です](https://bengoshun.com/ja/articles/tanki-taizai-shuro)（繁體中文版: https://bengoshun.com/articles/tanki-taizai-shuro）
-- [「外国人だから」は通用しない——日本の労働法は外国人従業員にも全部適用](https://bengoshun.com/ja/articles/gaikokujin-rodoho)（繁體中文版: https://bengoshun.com/articles/gaikokujin-rodoho）
-- [「うちの雇用じゃない」は防火壁になりません——業務委託・派遣の不法就労リスク](https://bengoshun.com/ja/articles/itaku-haken-fuho-shuro)（繁體中文版: https://bengoshun.com/articles/itaku-haken-fuho-shuro）
-- [従業員が理解できる言語で労働条件を説明する——外国人雇用時の明示義務と母語テンプレート](https://bengoshun.com/ja/articles/rodo-joken-meiji)（繁體中文版: https://bengoshun.com/articles/rodo-joken-meiji）
-- [ワーキングホリデーの台湾人を雇うとき——時間無制限、ただし地雷が3つ](https://bengoshun.com/ja/articles/working-holiday-koyo)（繁體中文版: https://bengoshun.com/articles/working-holiday-koyo）
-- [「不法滞在とは知らなかった」は言い訳にならない——不法就労助長罪と雇用前の確認義務](https://bengoshun.com/ja/articles/fuho-shuro-jocho)（繁體中文版: https://bengoshun.com/articles/fuho-shuro-jocho）
-- [「日本人と同等以上の報酬」要件](https://bengoshun.com/ja/articles/doto-hoshu-yoken)（繁體中文版: https://bengoshun.com/articles/doto-hoshu-yoken）
-- [外国人従業員が労災に遭ったら——保険は全面適用、ただし外国人特有の論点があります](https://bengoshun.com/ja/articles/gaikokujin-rosai)（繁體中文版: https://bengoshun.com/articles/gaikokujin-rosai）
-- [礼拝時間・ラマダン・ハラール——職場の宗教配慮の実務](https://bengoshun.com/ja/articles/shukyo-hairyo)（繁體中文版: https://bengoshun.com/articles/shukyo-hairyo）
-- [外国人雇用で使える助成金——外国人特化型と汎用型の整理](https://bengoshun.com/ja/articles/gaikokujin-joseikin)（繁體中文版: https://bengoshun.com/articles/gaikokujin-joseikin）
-- [留学生インターンの受入れ——有償インターン3つの建付けと週28時間の赤い線](https://bengoshun.com/ja/articles/ryugakusei-intern)（繁體中文版: https://bengoshun.com/articles/ryugakusei-intern）
-- [外国人従業員の日本語教育費用——会社負担の課税関係と「学び終えたら転職」対策](https://bengoshun.com/ja/articles/nihongo-kyoiku-hiyo)（繁體中文版: https://bengoshun.com/articles/nihongo-kyoiku-hiyo）
-- [入管の実地調査への対応](https://bengoshun.com/ja/articles/nyukan-jitchi-chosa)（繁體中文版: https://bengoshun.com/articles/nyukan-jitchi-chosa）
-- [外国人従業員の妊娠——産休・育休の権利、雇止めの禁区、在留資格への影響](https://bengoshun.com/ja/articles/gaikokujin-sankyu-ikukyu)（繁體中文版: https://bengoshun.com/articles/gaikokujin-sankyu-ikukyu）
-- [留学生を採用したら、4月入社までに何をするか——在留資格変更のタイムライン](https://bengoshun.com/ja/articles/ryugakusei-shinsotsu-saiyo)（繁體中文版: https://bengoshun.com/articles/ryugakusei-shinsotsu-saiyo）
-- [アルバイトの留学生、資格外活動許可を確認しましたか——在留カードの許可欄が鍵](https://bengoshun.com/ja/articles/shikakugai-katsudo-kakunin)（繁體中文版: https://bengoshun.com/articles/shikakugai-katsudo-kakunin）
-- [「日本語が下手だから給料が安い」は合法か——言語能力と待遇差の境界線](https://bengoshun.com/ja/articles/nihongo-taigusa)（繁體中文版: https://bengoshun.com/articles/nihongo-taigusa）
-- [外国人従業員の懲戒処分——規則が理解できる言語で伝わっていなければ処分は立ちません](https://bengoshun.com/ja/articles/gaikokujin-chokai)（繁體中文版: https://bengoshun.com/articles/gaikokujin-chokai）
-- [従業員が台湾に帰国する——最終給与・退職金の支払と送金、順序を誤ると厄介です](https://bengoshun.com/ja/articles/kikoku-saishu-kyuyo)（繁體中文版: https://bengoshun.com/articles/kikoku-saishu-kyuyo）
-- [永住者・定住者は「何でもできる」人材——ただし雇用手続はゼロではありません](https://bengoshun.com/ja/articles/eijusha-teijusha-shuro)（繁體中文版: https://bengoshun.com/articles/eijusha-teijusha-shuro）
-- [外国人を雇う前に在留カードで見るべき3点——不法就労助長罪の恐怖](https://bengoshun.com/ja/articles/zairyu-card)（繁體中文版: https://bengoshun.com/articles/zairyu-card）
-- [「日本人の配偶者等」の従業員を雇う——離婚の瞬間、在留資格のカウントダウンが始まります](https://bengoshun.com/ja/articles/nihonjin-haigusha-koyo)（繁體中文版: https://bengoshun.com/articles/nihonjin-haigusha-koyo）
-- [外国人を雇ってハローワークに届け出ましたか——外国人雇用状況届出は義務・罰金あり](https://bengoshun.com/ja/articles/gaikokujin-koyo-jokyo-todokede)（繁體中文版: https://bengoshun.com/articles/gaikokujin-koyo-jokyo-todokede）
-- [特定技能の登録支援機関の選び方——委託費の相場とダメな機関の見分け方](https://bengoshun.com/ja/articles/toroku-shien-kikan)（繁體中文版: https://bengoshun.com/articles/toroku-shien-kikan）
-- [海外在住者の国外リモート雇用](https://bengoshun.com/ja/articles/kokugai-remote-koyo)（繁體中文版: https://bengoshun.com/articles/kokugai-remote-koyo）
-- [外国人材の紹介手数料の相場と違法ブローカーの見分け方](https://bengoshun.com/ja/articles/shokai-tesuryo)（繁體中文版: https://bengoshun.com/articles/shokai-tesuryo）
 
 ## 日常生活／日常生活
 - [裁判まではしたくない——「民事調停」：手数料は訴訟の半分以下、簡易裁判所で話し合いの解決](https://bengoshun.com/ja/articles/minji-chotei)（繁體中文版: https://bengoshun.com/articles/minji-chotei）
